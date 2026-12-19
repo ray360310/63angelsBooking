@@ -1,0 +1,1803 @@
+{
+  "venues": {
+    "rokusan": {
+      "updatedAt": "2026-12-19T06:40:01.486Z",
+      "profiles": [
+        {
+          "id": "akanemitani",
+          "name": "美谷 朱音",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/11/00.jpg",
+          "url": "https://rokusanangel.jp/talent/akanemitani/",
+          "fields": {
+            "名前": "美谷 朱音",
+            "誕生日": "5月25日",
+            "出身": "埼玉県",
+            "身長": "166cm",
+            "趣味": "サウナ・旅行・ドライブ"
+          }
+        },
+        {
+          "id": "ichigo",
+          "name": "Ichigo",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2016/12/ICHIGO_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/ichigo/",
+          "fields": {
+            "名前": "Ichigo",
+            "誕生日": "9月30日",
+            "出身": "神奈川県",
+            "身長": "150cm",
+            "趣味": "読書",
+            "特技": "なんだろー？"
+          }
+        },
+        {
+          "id": "minori",
+          "name": "Minori",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2016/12/MINORI_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/minori/",
+          "fields": {
+            "名前": "Minori",
+            "誕生日": "8月10日",
+            "出身": "三重県",
+            "身長": "154cm",
+            "趣味": "歌うこと、踊ること、インテリア、ネットショッピング、旅行",
+            "特技": "甘いスイーツなら底なしに食べれる、ダンス"
+          }
+        },
+        {
+          "id": "sora",
+          "name": "Sora",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2021/02/00.jpg",
+          "url": "https://rokusanangel.jp/talent/sora/",
+          "fields": {
+            "名前": "Sora",
+            "誕生日": "4月28日",
+            "出身": "兵庫",
+            "身長": "168cm",
+            "趣味": "踊ること"
+          }
+        },
+        {
+          "id": "ribon",
+          "name": "Ribon",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2016/12/RIBON_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/ribon/",
+          "fields": {
+            "名前": "Ribon",
+            "誕生日": "9月7日",
+            "出身": "東京都",
+            "身長": "165cm",
+            "趣味": "ダンス",
+            "特技": "ダンス"
+          }
+        },
+        {
+          "id": "siori",
+          "name": "Siori",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/SHIORI_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/siori/",
+          "fields": {
+            "名前": "Siori",
+            "誕生日": "3月16日",
+            "出身": "宮城県仙台市",
+            "身長": "168cm",
+            "特技": "ラテンダンス、Photoshop"
+          }
+        },
+        {
+          "id": "minnie",
+          "name": "Minnie",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/MINNIE_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/minnie/",
+          "fields": {
+            "名前": "Minnie",
+            "誕生日": "7月22日",
+            "出身": "山形県",
+            "身長": "150cm",
+            "趣味": "ネットサーフィン",
+            "特技": "可愛い洋服見つける事"
+          }
+        },
+        {
+          "id": "ibuki",
+          "name": "Ibuki",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2019/03/Ibuki-1.png",
+          "url": "https://rokusanangel.jp/talent/ibuki/",
+          "fields": {
+            "名前": "Ibuki",
+            "誕生日": "12月10日",
+            "出身": "岐阜",
+            "身長": "160cm",
+            "趣味": "推し事",
+            "特技": "幸せを見つける事"
+          }
+        },
+        {
+          "id": "amina",
+          "name": "Amina",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/Amina_I.jpg",
+          "url": "https://rokusanangel.jp/talent/amina/",
+          "fields": {
+            "名前": "Amina",
+            "誕生日": "7月14日",
+            "出身": "埼玉県",
+            "身長": "153㎝",
+            "趣味": "二郎ラーメン・サウナ・美容・旅行",
+            "特技": "ポーカー"
+          }
+        },
+        {
+          "id": "choco",
+          "name": "Choco",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/CHOCO_アイキャッチ-1.png",
+          "url": "https://rokusanangel.jp/talent/choco/",
+          "fields": {
+            "名前": "Choco",
+            "誕生日": "11月9日",
+            "出身": "静岡",
+            "身長": "156cm",
+            "趣味": "チョコレート屋さん巡り",
+            "特技": "唐揚げをサクッとあげること"
+          }
+        },
+        {
+          "id": "futaba",
+          "name": "Futaba",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/09/FUTABA_TOP-1.png",
+          "url": "https://rokusanangel.jp/talent/futaba/",
+          "fields": {
+            "名前": "Futaba",
+            "誕生日": "3月9日",
+            "出身": "岐阜",
+            "身長": "154cm",
+            "趣味": "ゲーセン巡り・アニメ鑑賞",
+            "特技": "昭和歌謡を歌うこと"
+          }
+        },
+        {
+          "id": "puni",
+          "name": "Puni",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/PUNI_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/puni/",
+          "fields": {
+            "名前": "Puni",
+            "誕生日": "12月09日",
+            "出身": "東京",
+            "身長": "155cm",
+            "趣味": "ショッピング・カラオケに行く・半身浴",
+            "特技": "どんな匂いでも嗅げること！"
+          }
+        },
+        {
+          "id": "tsubaki",
+          "name": "Tsubaki",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2020/12/Tsubaki_i-1.jpg",
+          "url": "https://rokusanangel.jp/talent/tsubaki/",
+          "fields": {
+            "名前": "Tsubaki",
+            "誕生日": "3月10日",
+            "出身": "北海道",
+            "身長": "155cm",
+            "趣味": "カラオケ、映画鑑賞、料理、ファッション、海、カフェ巡り、人間観察",
+            "特技": "バスケット"
+          }
+        },
+        {
+          "id": "mina",
+          "name": "Mina",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/MINA_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/mina/",
+          "fields": {
+            "名前": "Mina",
+            "誕生日": "2月10日",
+            "出身": "東京",
+            "身長": "170cm",
+            "趣味": "ポールダンス（練習中）",
+            "特技": "肩の関節外せること"
+          }
+        },
+        {
+          "id": "hana",
+          "name": "Hana",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/HANA_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/hana/",
+          "fields": {
+            "名前": "Hana",
+            "誕生日": "1月26日",
+            "出身": "大阪",
+            "身長": "159cm",
+            "趣味": "ダンス鑑賞・YouTube鑑賞・バラエティ番組鑑賞",
+            "特技": "ダンス・絵を描くこと"
+          }
+        },
+        {
+          "id": "mirei",
+          "name": "Mirei",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2020/12/Mirei_I.jpg",
+          "url": "https://rokusanangel.jp/talent/mirei/",
+          "fields": {
+            "名前": "Mirei",
+            "誕生日": "9月5日",
+            "出身": "熊本",
+            "身長": "166cm",
+            "趣味": "美味しいご飯屋さん巡り",
+            "特技": "振り覚えの速さ"
+          }
+        },
+        {
+          "id": "nano",
+          "name": "Nano",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/NANO_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/nano/",
+          "fields": {
+            "名前": "Nano",
+            "誕生日": "6月18日",
+            "出身": "広島",
+            "身長": "157cm",
+            "趣味": "料理、読書",
+            "特技": "クラッシックバレエ"
+          }
+        },
+        {
+          "id": "chino",
+          "name": "Chino",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/CHINO_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/chino/",
+          "fields": {
+            "名前": "Chino",
+            "誕生日": "7月7日",
+            "出身": "広島",
+            "身長": "152cm",
+            "趣味": "絵を描く事",
+            "特技": "クラッシックバレエ"
+          }
+        },
+        {
+          "id": "yua",
+          "name": "Yua",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/Yua_I.jpg",
+          "url": "https://rokusanangel.jp/talent/yua/",
+          "fields": {
+            "名前": "Yua",
+            "誕生日": "4月28日",
+            "出身": "愛知",
+            "身長": "153cm",
+            "趣味": "アイドル鑑賞",
+            "特技": "どこでも寝れる"
+          }
+        },
+        {
+          "id": "yume",
+          "name": "Yume",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/YUME_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/yume/",
+          "fields": {
+            "名前": "Yume",
+            "誕生日": "9月20日",
+            "出身": "神奈川",
+            "身長": "148cm",
+            "趣味": "アニメ、韓国ドラマ鑑賞",
+            "特技": "書道"
+          }
+        },
+        {
+          "id": "rumi",
+          "name": "Rumi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/RUMI_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/rumi/",
+          "fields": {
+            "名前": "Rumi",
+            "誕生日": "8月27日",
+            "出身": "東京",
+            "身長": "158cm",
+            "趣味": "動画鑑賞",
+            "特技": "裁縫できます！洋服作れます！"
+          }
+        },
+        {
+          "id": "ranka",
+          "name": "Ranka",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2021/07/Ranka_I.jpg",
+          "url": "https://rokusanangel.jp/talent/ranka/",
+          "fields": {
+            "名前": "Ranka",
+            "誕生日": "3月2日",
+            "出身": "福島",
+            "身長": "156cm",
+            "趣味": "犬と遊ぶこと",
+            "特技": "アルプス一万尺"
+          }
+        },
+        {
+          "id": "mone",
+          "name": "Mone",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2021/07/MONE.png",
+          "url": "https://rokusanangel.jp/talent/mone/",
+          "fields": {
+            "名前": "Mone",
+            "誕生日": "8月11日",
+            "出身": "青森",
+            "身長": "168cm",
+            "趣味": "食べること、ゲーム",
+            "特技": "大富豪、ポケモンの鳴き声"
+          }
+        },
+        {
+          "id": "misuzu",
+          "name": "Misuzu",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/MISUZU_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/misuzu/",
+          "fields": {
+            "名前": "Misuzu",
+            "誕生日": "9月3日",
+            "出身": "高知",
+            "身長": "154cm",
+            "趣味": "美味しいご飯屋さん巡り・旅行",
+            "特技": "絵を描くこと"
+          }
+        },
+        {
+          "id": "miu",
+          "name": "Miu",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2021/07/00.jpg",
+          "url": "https://rokusanangel.jp/talent/miu/",
+          "fields": {
+            "名前": "Miu",
+            "誕生日": "5月8日",
+            "出身": "千葉",
+            "身長": "168cm",
+            "趣味": "猫アレルギーだけど猫を眺めること・筋トレ",
+            "特技": "絵を描くこと・マイペース"
+          }
+        },
+        {
+          "id": "ebi",
+          "name": "Ebi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/EBI_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/ebi/",
+          "fields": {
+            "名前": "Ebi",
+            "誕生日": "11月1日",
+            "出身": "北海道",
+            "身長": "160cm",
+            "趣味": "食べること",
+            "特技": "お料理"
+          }
+        },
+        {
+          "id": "urara",
+          "name": "Urara",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/URARA_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/urara/",
+          "fields": {
+            "名前": "Urara"
+          }
+        },
+        {
+          "id": "beru",
+          "name": "Beru",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2022/09/BERU_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/beru/",
+          "fields": {
+            "名前": "Beru",
+            "誕生日": "07/25",
+            "出身": "秋田",
+            "身長": "167cm",
+            "趣味": "愛犬、食べること、銭湯めぐり",
+            "特技": "痛みに強い"
+          }
+        },
+        {
+          "id": "kirari",
+          "name": "Kirari",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/09/KIRARI_TOP-1.png",
+          "url": "https://rokusanangel.jp/talent/kirari/",
+          "fields": {
+            "名前": "Kirari",
+            "誕生日": "3月16日",
+            "出身": "茨城",
+            "身長": "156cm",
+            "趣味": "歌うこと",
+            "特技": "片手で回る (ハンドグライド)"
+          }
+        },
+        {
+          "id": "yamato",
+          "name": "Yamato",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/09/YAMATO_TOP-1.png",
+          "url": "https://rokusanangel.jp/talent/yamato/",
+          "fields": {
+            "名前": "Yamato",
+            "誕生日": "05月27日",
+            "出身": "福島",
+            "身長": "158cm",
+            "趣味": "ドラム",
+            "特技": "I字バランス 即寝"
+          }
+        },
+        {
+          "id": "misa",
+          "name": "Misa",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2016/12/MISA_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/misa/",
+          "fields": {
+            "名前": "Misa",
+            "誕生日": "3月19日",
+            "出身": "東京",
+            "身長": "157cm",
+            "趣味": "アイドル鑑賞、ドラマ観る、美容",
+            "特技": "空気を読む、マッサージ"
+          }
+        },
+        {
+          "id": "riina",
+          "name": "Riina",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/RIINA_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/riina/",
+          "fields": {
+            "名前": "Riina",
+            "誕生日": "10月25日",
+            "出身": "熊本",
+            "身長": "155cm",
+            "趣味": "美味しいもの巡り・KPOPのカバー",
+            "特技": "ご飯を美味しそうに食べること"
+          }
+        },
+        {
+          "id": "ruu",
+          "name": "Ruu",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2016/12/RUU_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/ruu/",
+          "fields": {
+            "名前": "Ruu",
+            "誕生日": "07月07日",
+            "出身": "東京",
+            "身長": "158cm",
+            "趣味": "寝ること",
+            "特技": "足が速いこと"
+          }
+        },
+        {
+          "id": "selena",
+          "name": "Selena",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/SELENA_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/selena/",
+          "fields": {
+            "名前": "Selena",
+            "誕生日": "1月10日",
+            "出身": "東京",
+            "身長": "163cm",
+            "趣味": "サウナ・ディズニー・アニメ鑑賞",
+            "特技": "採血"
+          }
+        },
+        {
+          "id": "mitsuri",
+          "name": "Mitsuri",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/07/00-1.jpg",
+          "url": "https://rokusanangel.jp/talent/mitsuri/",
+          "fields": {
+            "名前": "Mitsuri",
+            "誕生日": "4月5日",
+            "出身": "茨城",
+            "身長": "158cm",
+            "趣味": "サウナで整う・旅行・ドライブ",
+            "特技": "どこでもすぐ寝れます！"
+          }
+        },
+        {
+          "id": "maika",
+          "name": "Maika",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/07/00.jpg",
+          "url": "https://rokusanangel.jp/talent/maika/",
+          "fields": {
+            "名前": "Maika",
+            "誕生日": "2月8日",
+            "出身": "埼玉",
+            "身長": "158cm",
+            "趣味": "雑学クイズ",
+            "特技": "スマホ広告の小さい×を一撃で押せる"
+          }
+        },
+        {
+          "id": "ami",
+          "name": "Ami",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/09/AMI_TOP-1.png",
+          "url": "https://rokusanangel.jp/talent/ami/",
+          "fields": {
+            "名前": "Ami",
+            "誕生日": "3月9日",
+            "出身": "神奈川",
+            "身長": "160cm",
+            "趣味": "野球観戦･テーマパークに遊びに行く",
+            "特技": "ヘアアレンジ"
+          }
+        },
+        {
+          "id": "tina",
+          "name": "Tina",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/11/00.jpg",
+          "url": "https://rokusanangel.jp/talent/tina/",
+          "fields": {
+            "名前": "Tina",
+            "誕生日": "8月30日",
+            "出身": "北海道",
+            "身長": "158cm",
+            "趣味": "お酒を飲むこと・貯金",
+            "特技": "誰とでも仲良くなれること"
+          }
+        },
+        {
+          "id": "aina",
+          "name": "Aina",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/11/AINA_TOP-1.png",
+          "url": "https://rokusanangel.jp/talent/aina/",
+          "fields": {
+            "名前": "Aina",
+            "誕生日": "12月5日",
+            "出身": "栃木",
+            "身長": "154cm",
+            "趣味": "パフェ巡り",
+            "特技": "卵の殻向き"
+          }
+        },
+        {
+          "id": "anri",
+          "name": "Anri",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/Anri_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/anri/",
+          "fields": {
+            "名前": "Anri",
+            "誕生日": "3月24日",
+            "出身": "茨城",
+            "身長": "156cm",
+            "趣味": "料理",
+            "特技": "誰とでも仲良くなれること"
+          }
+        },
+        {
+          "id": "nachanmanatsu",
+          "name": "Nachan(Manatsu)",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/09/Nachan_I.jpg",
+          "url": "https://rokusanangel.jp/talent/nachanmanatsu/",
+          "fields": {
+            "名前": "Nachan(Manatsu)",
+            "誕生日": "08月28日",
+            "出身": "大阪",
+            "身長": "162cm",
+            "趣味": "おいしいものリサーチ",
+            "特技": "高速まばたき"
+          }
+        },
+        {
+          "id": "ako",
+          "name": "Ako",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/09/00-1.jpg",
+          "url": "https://rokusanangel.jp/talent/ako/",
+          "fields": {
+            "名前": "Ako",
+            "誕生日": "1月27日",
+            "出身": "茨城",
+            "身長": "153cm",
+            "趣味": "ヨガ、ダイエット",
+            "特技": "餃子作り、愛犬とお話する"
+          }
+        },
+        {
+          "id": "remi",
+          "name": "Remi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/09/00.jpg",
+          "url": "https://rokusanangel.jp/talent/remi/",
+          "fields": {
+            "名前": "Remi",
+            "誕生日": "4月21日",
+            "出身": "長崎",
+            "身長": "163cm",
+            "趣味": "ビーチで泳ぐこと",
+            "特技": "バイリンガル (英語と日本語)"
+          }
+        },
+        {
+          "id": "madoka",
+          "name": "Madoka",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/09/MASOKA_アイキャッチ.png",
+          "url": "https://rokusanangel.jp/talent/madoka/",
+          "fields": {
+            "名前": "Madoka",
+            "誕生日": "1月9日",
+            "出身": "東京",
+            "身長": "153cm",
+            "趣味": "サウナ",
+            "特技": "血液型当てる"
+          }
+        },
+        {
+          "id": "yuka",
+          "name": "Yuka",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2023/09/Yuka_i.jpg",
+          "url": "https://rokusanangel.jp/talent/yuka/",
+          "fields": {
+            "名前": "Yuka",
+            "誕生日": "9月3日",
+            "出身": "神奈川",
+            "身長": "158cm",
+            "趣味": "ショッピング、カフェ巡り",
+            "特技": "着物の着付け"
+          }
+        },
+        {
+          "id": "kanade",
+          "name": "Kanade",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/06/Kanade_i.png",
+          "url": "https://rokusanangel.jp/talent/kanade/",
+          "fields": {
+            "名前": "Kanade",
+            "誕生日": "3月7日",
+            "出身": "静岡",
+            "身長": "157cm",
+            "趣味": "ゲーム コスプレ",
+            "特技": "ヲタ芸"
+          }
+        },
+        {
+          "id": "konatsu",
+          "name": "Konatsu",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/09/KONATSU_TOP-1.png",
+          "url": "https://rokusanangel.jp/talent/konatsu/",
+          "fields": {
+            "名前": "Konatsu",
+            "誕生日": "6月12日",
+            "出身": "茨城",
+            "身長": "155cm",
+            "趣味": "音楽を聴くこと",
+            "特技": "文字を綺麗に書くこと"
+          }
+        },
+        {
+          "id": "izumi",
+          "name": "Izumi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/05/Izumi_I-1.png",
+          "url": "https://rokusanangel.jp/talent/izumi/",
+          "fields": {
+            "名前": "Izumi",
+            "誕生日": "11月17日",
+            "出身": "青森",
+            "身長": "155cm",
+            "趣味": "サウナ",
+            "特技": "効きりんご"
+          }
+        },
+        {
+          "id": "fuyuka",
+          "name": "Fuyuka",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/03/00.jpg",
+          "url": "https://rokusanangel.jp/talent/fuyuka/",
+          "fields": {
+            "名前": "Fuyuka",
+            "誕生日": "12月24日",
+            "出身": "神奈川",
+            "身長": "162cm",
+            "趣味": "ショッピング",
+            "特技": "アクロバット"
+          }
+        },
+        {
+          "id": "kana",
+          "name": "Kana",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/Kana_I-1.jpg",
+          "url": "https://rokusanangel.jp/talent/kana/",
+          "fields": {
+            "名前": "Kana",
+            "誕生日": "8月21日",
+            "出身": "愛知",
+            "身長": "160cm",
+            "趣味": "美容 お笑い",
+            "特技": "人の顔と名前覚えること・ノンアルで酔えること"
+          }
+        },
+        {
+          "id": "cookie",
+          "name": "Cookie",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/Cookie_I.jpg",
+          "url": "https://rokusanangel.jp/talent/cookie/",
+          "fields": {
+            "名前": "Cookie",
+            "誕生日": "12月6日",
+            "出身": "愛知県",
+            "身長": "156㎝",
+            "趣味": "お笑い鑑賞、ラジオ、音楽を聴く、読書、一人旅、美容、かき氷を食べる",
+            "特技": "手相占い、走ること、ピアノ、習字"
+          }
+        },
+        {
+          "id": "ito",
+          "name": "Ito",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/07/Ito_I.jpg",
+          "url": "https://rokusanangel.jp/talent/ito/",
+          "fields": {
+            "名前": "Ito",
+            "誕生日": "3月11日",
+            "出身": "静岡県",
+            "身長": "155㎝",
+            "趣味": "アニメ鑑賞、旅行、かき氷めぐり",
+            "特技": "歌うこと、犬猫の性別を当てること"
+          }
+        },
+        {
+          "id": "kurumi",
+          "name": "Kurumi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/09/Kurumi_1.jpg",
+          "url": "https://rokusanangel.jp/talent/kurumi/",
+          "fields": {
+            "名前": "Kurumi",
+            "誕生日": "7月25日",
+            "出身": "兵庫県",
+            "身長": "160㎝",
+            "趣味": "美味しいごはんを食べること",
+            "特技": "どこでも爆睡できること"
+          }
+        },
+        {
+          "id": "mugi",
+          "name": "Mugi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2024/09/Mugi_I.jpg",
+          "url": "https://rokusanangel.jp/talent/mugi/",
+          "fields": {
+            "名前": "Mugi",
+            "誕生日": "6月1日",
+            "出身": "栃木県",
+            "身長": "157㎝",
+            "趣味": "創作料理、映画鑑賞",
+            "特技": "お寿司いっぱい食べられる、UFOキャッチャー"
+          }
+        },
+        {
+          "id": "azusa",
+          "name": "Azusa",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/02/AZUSA_TOP.png",
+          "url": "https://rokusanangel.jp/talent/azusa/",
+          "fields": {
+            "名前": "Azusa",
+            "誕生日": "9月12日",
+            "出身": "北海道",
+            "身長": "165cm",
+            "趣味": "アニメ鑑賞、編み物",
+            "特技": "スノーボード"
+          }
+        },
+        {
+          "id": "anzu",
+          "name": "Anzu",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/Anzu_I.png",
+          "url": "https://rokusanangel.jp/talent/anzu/",
+          "fields": {
+            "名前": "Anzu",
+            "誕生日": "5月7日",
+            "出身": "兵庫",
+            "身長": "168cm",
+            "趣味": "食べ歩き・裁縫・ 料理",
+            "特技": "模写･･･お手本があればなんでも描き写せます！"
+          }
+        },
+        {
+          "id": "himika",
+          "name": "Himika",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/Himika_I.png",
+          "url": "https://rokusanangel.jp/talent/himika/",
+          "fields": {
+            "名前": "Himika",
+            "誕生日": "7月30日",
+            "出身": "東京",
+            "身長": "155cm",
+            "趣味": "格闘技観戦・犬の散歩",
+            "特技": "裁縫・料理"
+          }
+        },
+        {
+          "id": "kanami",
+          "name": "Kanami",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/Kanami_I.png",
+          "url": "https://rokusanangel.jp/talent/kanami/",
+          "fields": {
+            "名前": "Kanami",
+            "誕生日": "11月9日",
+            "出身": "大阪",
+            "身長": "158cm",
+            "趣味": "読書・コーヒー・旅行",
+            "特技": "スーパーボールすくい・鉄棒・身長ぴったり当てれる"
+          }
+        },
+        {
+          "id": "riko",
+          "name": "Riko",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/Riko_I.png",
+          "url": "https://rokusanangel.jp/talent/riko/",
+          "fields": {
+            "名前": "Riko",
+            "誕生日": "10月8日",
+            "出身": "東京",
+            "身長": "164cm",
+            "趣味": "TikTok撮影・自撮り",
+            "特技": "ばび語"
+          }
+        },
+        {
+          "id": "itsuki",
+          "name": "Itsuki",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/Itsuki_I.png",
+          "url": "https://rokusanangel.jp/talent/itsuki/",
+          "fields": {
+            "名前": "Itsuki",
+            "誕生日": "8月16日",
+            "出身": "東京",
+            "身長": "153cm",
+            "趣味": "コスプレ"
+          }
+        },
+        {
+          "id": "karina",
+          "name": "Karina",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/Karina_I.png",
+          "url": "https://rokusanangel.jp/talent/karina/",
+          "fields": {
+            "名前": "Karina",
+            "誕生日": "11月4日",
+            "出身": "香川",
+            "身長": "160cm",
+            "趣味": "ゲーム・アニメ",
+            "特技": "料理"
+          }
+        },
+        {
+          "id": "maya",
+          "name": "Maya",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/00.jpg",
+          "url": "https://rokusanangel.jp/talent/maya/",
+          "fields": {
+            "名前": "Maya",
+            "誕生日": "5月4日",
+            "出身": "秋田",
+            "身長": "160cm",
+            "趣味": "サウナ・ゴルフ",
+            "特技": "スノボー"
+          }
+        },
+        {
+          "id": "ruka",
+          "name": "Ruka",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/05/Ruka_I.png",
+          "url": "https://rokusanangel.jp/talent/ruka/",
+          "fields": {
+            "名前": "Ruka",
+            "誕生日": "6月5日",
+            "出身": "埼玉",
+            "身長": "160cm",
+            "趣味": "音楽を聴くこと",
+            "特技": "人間観察"
+          }
+        },
+        {
+          "id": "shui",
+          "name": "Shui",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/Shui_I-1.jpg",
+          "url": "https://rokusanangel.jp/talent/shui/",
+          "fields": {
+            "名前": "Shui",
+            "誕生日": "3月28日",
+            "出身": "愛知県",
+            "身長": "155cm",
+            "趣味": "韓国ドラマ見る事、自然に行く事、麻辣湯食べる事",
+            "特技": "ウインク♡"
+          }
+        },
+        {
+          "id": "leti",
+          "name": "Leti",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/08/LETI.png",
+          "url": "https://rokusanangel.jp/talent/leti/",
+          "fields": {
+            "名前": "Leti",
+            "誕生日": "8月15日",
+            "出身": "ブラジル",
+            "身長": "168cm",
+            "趣味": "音楽聴くこと、ドラマ鑑賞",
+            "特技": "人の特徴掴むのめっちゃ早い"
+          }
+        },
+        {
+          "id": "rai",
+          "name": "Rai",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2025/08/RAI.png",
+          "url": "https://rokusanangel.jp/talent/rai/",
+          "fields": {
+            "名前": "Rai",
+            "誕生日": "6月5日",
+            "出身": "山口",
+            "身長": "158cm",
+            "趣味": "アニメ鑑賞！",
+            "特技": "舐めたらなんの漢方か当てれます"
+          }
+        },
+        {
+          "id": "haruna",
+          "name": "Haruna",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/Haruna_i.jpg",
+          "url": "https://rokusanangel.jp/talent/haruna/",
+          "fields": {
+            "名前": "Haruna",
+            "誕生日": "12月20日",
+            "出身": "福岡県",
+            "身長": "163cm",
+            "趣味": "猫とお話すること",
+            "特技": "ギターちょっと弾けます！"
+          }
+        },
+        {
+          "id": "miyuki",
+          "name": "Miyuki",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/Miyuki_i.jpg",
+          "url": "https://rokusanangel.jp/talent/miyuki/",
+          "fields": {
+            "名前": "Miyuki",
+            "誕生日": "2月23日",
+            "出身": "東京都",
+            "身長": "157cm",
+            "趣味": "カフェ巡り、旅行、ドラマ•映画鑑賞",
+            "特技": "水泳"
+          }
+        },
+        {
+          "id": "asahi",
+          "name": "Asahi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/Asahi_i.jpg",
+          "url": "https://rokusanangel.jp/talent/asahi/",
+          "fields": {
+            "名前": "Asahi",
+            "誕生日": "5月23日",
+            "出身": "神奈川県",
+            "身長": "157cm",
+            "趣味": "御朱印集め 動画編集",
+            "特技": "立ちブリッヂ 引き笑い"
+          }
+        },
+        {
+          "id": "sarara",
+          "name": "Sarara",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/SARARA_I.jpg",
+          "url": "https://rokusanangel.jp/talent/sarara/",
+          "fields": {
+            "名前": "Sarara",
+            "誕生日": "8月18日",
+            "出身": "千葉県",
+            "身長": "158cm",
+            "趣味": "旅行、犬とお出かけ、美味しいご飯を食べる",
+            "特技": "早寝"
+          }
+        },
+        {
+          "id": "yui",
+          "name": "Yui",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/YUI_I.jpg",
+          "url": "https://rokusanangel.jp/talent/yui/",
+          "fields": {
+            "名前": "Yui",
+            "誕生日": "1月27日",
+            "出身": "韓国",
+            "身長": "168cm",
+            "趣味": "料理、どうぶつの森、カフェ巡り",
+            "特技": "ブランケットさえあればどこでも寝れる、ブリッジ姿勢で歩ける"
+          }
+        },
+        {
+          "id": "rin",
+          "name": "Rin",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/RIN_I.jpg",
+          "url": "https://rokusanangel.jp/talent/rin/",
+          "fields": {
+            "名前": "Rin",
+            "誕生日": "9月23日",
+            "出身": "群馬県",
+            "身長": "148cm",
+            "趣味": "ディズニー、旅行",
+            "特技": "料理"
+          }
+        },
+        {
+          "id": "rui",
+          "name": "Rui",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/03/RUI_I.jpg",
+          "url": "https://rokusanangel.jp/talent/rui/",
+          "fields": {
+            "名前": "Rui",
+            "誕生日": "11月8日",
+            "出身": "奈良県",
+            "身長": "167cm",
+            "趣味": "人間観察、シーシャ、美味しいご飯屋さん探し",
+            "特技": "四つ葉のクローバーを見つけるのが早い"
+          }
+        },
+        {
+          "id": "niji",
+          "name": "Niji",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/07/00.jpg",
+          "url": "https://rokusanangel.jp/talent/niji/",
+          "fields": {
+            "名前": "Niji",
+            "誕生日": "8月20日",
+            "出身": "北海道",
+            "身長": "153cm",
+            "趣味": "海外旅行、お花と植物を育てること",
+            "特技": "大食い"
+          }
+        },
+        {
+          "id": "kai",
+          "name": "Kai",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/07/00-1.jpg",
+          "url": "https://rokusanangel.jp/talent/kai/",
+          "fields": {
+            "名前": "Kai",
+            "誕生日": "10月4日",
+            "出身": "千葉県",
+            "身長": "153cm",
+            "趣味": "岩盤浴、ドライブ",
+            "特技": "ダーツ(JAPANプロ)、どこでも寝れること"
+          }
+        },
+        {
+          "id": "koto",
+          "name": "Koto",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/06/00.jpg",
+          "url": "https://rokusanangel.jp/talent/koto/",
+          "fields": {
+            "名前": "Koto",
+            "誕生日": "５月４日",
+            "出身": "香川県",
+            "身長": "159cm",
+            "趣味": "ゲーム",
+            "特技": "歌うこと、ピアノ"
+          }
+        },
+        {
+          "id": "kei",
+          "name": "Kei",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/06/00-1.jpg",
+          "url": "https://rokusanangel.jp/talent/kei/",
+          "fields": {
+            "名前": "Kei",
+            "誕生日": "2月11日",
+            "出身": "埼玉県",
+            "身長": "163cm",
+            "趣味": "サウナ、美容、美味しいご飯食べること",
+            "特技": "茶道"
+          }
+        },
+        {
+          "id": "tsumugi",
+          "name": "Tsumugi",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/06/00-3.jpg",
+          "url": "https://rokusanangel.jp/talent/tsumugi/",
+          "fields": {
+            "名前": "Tsumugi",
+            "誕生日": "8月1日",
+            "出身": "東京都",
+            "身長": "158cm",
+            "趣味": "UFOキャッチャー・サウナ・夜道散歩",
+            "特技": "タヒチアンダンス・ピアノ・タイピングが早い"
+          }
+        },
+        {
+          "id": "maho",
+          "name": "Maho",
+          "image": "https://rokusanangel.jp/wp/wp-content/uploads/2026/06/00-4.jpg",
+          "url": "https://rokusanangel.jp/talent/maho/",
+          "fields": {
+            "名前": "Maho",
+            "誕生日": "7月17日",
+            "出身": "福岡県",
+            "身長": "155cm",
+            "趣味": "旅行、美味しいご飯屋さん巡り、ゴルフ、野球観戦",
+            "特技": "人より酸っぱいものを食べれる・リサーチ力(気になることは納得するまで調べる)"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "id": "rokusan-0",
+          "name": "ノーマルプラン",
+          "price": 8500,
+          "detail": "8,500円（1ドリンク）",
+          "selectable": false
+        },
+        {
+          "id": "rokusan-1",
+          "name": "前方確定スーパーファンサ席",
+          "price": 13500,
+          "detail": "13,500円（ステージ前方2列確約+1ドリンク+光る棒）",
+          "selectable": true
+        },
+        {
+          "id": "rokusan-2",
+          "name": "ど迫力プラン【前方】",
+          "price": 11500,
+          "detail": "11,500円（最前列確約+1ドリンク+光る棒）",
+          "selectable": true
+        },
+        {
+          "id": "rokusan-3",
+          "name": "ど迫力プラン【後方】",
+          "price": 10000,
+          "detail": "10,000円（最前列確約+1ドリンク+光る棒）",
+          "selectable": true
+        },
+        {
+          "id": "rokusan-4",
+          "name": "『超』ど迫力プラン",
+          "price": 14000,
+          "detail": "14,000円（ステージ前最前列確約+1ドリンク+光る棒）",
+          "selectable": true
+        },
+        {
+          "id": "rokusan-5",
+          "name": "プレミアムプラン",
+          "price": 16000,
+          "detail": "16,000円（ステージ前最前列確約+1ドリンク+光る棒）",
+          "selectable": true
+        },
+        {
+          "id": "rokusan-6",
+          "name": "女子会プラン",
+          "price": 3000,
+          "detail": "3,000円（+1drink） ※女性のみでご来店のお客様に限ります。男性が1名でも含まれている場合は適用外となります。予めご了承ください。 ※ノーマルプラン・女性のみを選択されますとカート画面で女子会割引が適用された料金に再計算されます。",
+          "selectable": false
+        },
+        {
+          "id": "rokusan-7",
+          "name": "VIPソファー席",
+          "price": 18750,
+          "detail": "18,750円/1名 各部ショータイム終了までのお時間となります。続けて次のショータイムをご希望の場合、12,500円/1名にてご延長いただけます。 （ご予約状況により、ご希望に添えない場合もございます。予めご理解の程よろしくお願いします。） ※ドリンク・シャンパン等は別途料金となります。 ※お支払いは後払いとなります。※クレジットカード利用可能 ※ステージ横の2席につきましては、ミニマムチャージ93,750円となります。 ※イベント等、料金が変更になる場合がございます。 ※初めてご予約のお客様につきましては、代表者の方の身分証またはクレジットカードのお預かりが必要となります。 ※お会計に関しましては、お預かり以外のカードや現金でもお支払い可能です。 詳しくはスタッフまでお問い合わせください。",
+          "selectable": false
+        }
+      ],
+      "calendar": {
+        "2026-12-19": "booking",
+        "2026-12-20": "booking",
+        "2026-12-21": "booking",
+        "2026-12-22": "booking",
+        "2026-12-23": "booking",
+        "2026-12-24": "booking",
+        "2026-12-25": "booking",
+        "2026-12-26": "booking",
+        "2026-12-27": "booking",
+        "2026-12-28": "booking",
+        "2026-12-29": "booking",
+        "2026-12-30": "booking",
+        "2026-12-31": "booking",
+        "2027-01-01": "booking",
+        "2027-01-02": "booking",
+        "2027-01-03": "booking",
+        "2027-01-04": "booking",
+        "2027-01-05": "booking",
+        "2027-01-06": "booking",
+        "2027-01-07": "booking",
+        "2027-01-08": "booking",
+        "2027-01-09": "booking",
+        "2027-01-10": "booking",
+        "2027-01-11": "booking",
+        "2027-01-12": "booking",
+        "2027-01-13": "booking",
+        "2027-01-14": "booking",
+        "2027-01-15": "booking",
+        "2027-01-16": "booking",
+        "2027-01-17": "booking",
+        "2027-01-18": "booking",
+        "2027-01-19": "booking"
+      },
+      "events": [
+        {
+          "date": "2026-12-20",
+          "title": "クリスマスサンタコス"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Puni＆Kuroto Birthday Event"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "クリスマスサンタコス"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Fuyuka Birthday Event"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "クリスマスイブ"
+        },
+        {
+          "date": "2026-12-25",
+          "title": "Merry XMAS"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Ibuki Birthday Event"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "White party"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "White party"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "White party"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "カウントダウン"
+        },
+        {
+          "date": "2027-01-07",
+          "title": "Asahi 1st Anniversary"
+        },
+        {
+          "date": "2027-01-12",
+          "title": "ういデビュー‼︎"
+        },
+        {
+          "date": "2027-01-17",
+          "title": "ゆあ卒業"
+        }
+      ]
+    },
+    "spark": {
+      "updatedAt": "2026-12-19T06:40:07.696Z",
+      "profiles": [
+        {
+          "id": "lilica",
+          "name": "LILICA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/9a675773e379716c78b8483f64d23845b76dc717-1767x2650.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/lilica/",
+          "fields": {
+            "出身": "東京都",
+            "趣味": "お酒を飲む、読書、仕事",
+            "特技": "ダンス"
+          }
+        },
+        {
+          "id": "tsukino",
+          "name": "TSUKINO",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/52c5756214982335625d0d935532529730725771-1705x2558.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/tsukino/",
+          "fields": {
+            "出身": "東京都",
+            "趣味": "仕事/飲酒/観劇/美味しいもの巡り/ネイル/ガチャポン巡り/イヌの散歩/おしゃれカフェ巡り",
+            "特技": "着付け/目ん玉リレー/人を匂いで当てる事/香水ブランド品当て/じゃんけん/人の行動ルーティンを記憶する事"
+          }
+        },
+        {
+          "id": "mio",
+          "name": "MIO",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/ce648b6a912b0183c4c7acd85d92e34f7b900d9e-1476x2214.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/mio/",
+          "fields": {
+            "出身": "埼玉県",
+            "趣味": "犬の散歩、サウナ",
+            "特技": "人の歌に合わせて即興でハモる事"
+          }
+        },
+        {
+          "id": "sally",
+          "name": "SALLY",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/8b1fb6cbd9a7c1cede57dc08b4b541c478152a47-707x1061.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/sally/",
+          "fields": {
+            "出身": "神奈川県",
+            "趣味": "絶対音感、日常会話程度の英語力",
+            "特技": "絶対音感、日常会話程度の英語力"
+          }
+        },
+        {
+          "id": "uraraspark",
+          "name": "URARA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/d9f14377199d42fca1af1d1cc08b6760b4300d95-1710x2565.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/uraraspark/",
+          "fields": {
+            "出身": "広島県",
+            "趣味": "綺麗な海で泳ぐこと",
+            "特技": "人魚になって泳ぐことができる"
+          }
+        },
+        {
+          "id": "moka",
+          "name": "MOKA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/2fa77d29e4420c41818a83c478ef683cf75fcedc-741x1111.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/moka/",
+          "fields": {
+            "介紹": "MOKAは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "osuzu",
+          "name": "OSUZU",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/b4331f50a08e1ae5cb606ccc49ba84dce3975298-606x820.png?rect=30,0,547,820&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/osuzu/",
+          "fields": {
+            "出身": "愛媛県",
+            "趣味": "お味噌汁を作る",
+            "特技": "足つぼで痛いのに耐える"
+          }
+        },
+        {
+          "id": "satsuki-2",
+          "name": "SATSUKI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/f158a91474a200dc6c1d13419f6ba1547735f5f8-770x1155.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/satsuki-2/",
+          "fields": {
+            "出身": "兵庫県",
+            "趣味": "一人カラオケ/ホラー映画鑑賞/恐竜が好き（博物館に行く)/ガチャガチャ好き",
+            "特技": "英語・韓国語/特殊メイクできる（資格有)/ドールのリペイント/三点倒立"
+          }
+        },
+        {
+          "id": "amo",
+          "name": "AMO",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/9005cdc2660bf8c91341d3b11cdbe3ac50212ec2-1617x2427.jpg?rect=0,1,1617,2426&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/amo/",
+          "fields": {
+            "出身": "静岡県",
+            "趣味": "目標を決めたらやり遂げるまで諦めないこと、振り覚えがはやいこと",
+            "特技": "目標を決めたらやり遂げるまで諦めないこと、振り覚えがはやいこと"
+          }
+        },
+        {
+          "id": "anna",
+          "name": "ANNA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/f9a52046c84cf3fddf0af951a72ba6709bd5b9bb-1598x2397.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/anna/",
+          "fields": {
+            "出身": "静岡県",
+            "趣味": "ディズニーに行く、カフェ巡り、一人飯、一人カラオケ、アイドルライブ、エスターバニー活",
+            "特技": "魚捌ける、書道硬筆毛筆共に8段、1から無量大数まで数字暗記、すぐに泣ける、笑顔が誰よりも得意、一人で焼肉も海外も余裕"
+          }
+        },
+        {
+          "id": "rian",
+          "name": "LIAN",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/ca076af965b817d0e2e9b57bb71191d0b18c4ae2-1607x2410.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/rian/",
+          "fields": {
+            "出身": "千葉県",
+            "趣味": "サウナ/温泉/散歩/アニメ、映画鑑賞",
+            "特技": "ドラム/ピアノ"
+          }
+        },
+        {
+          "id": "eika",
+          "name": "EIKA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/d0b166140ce4962068d3d36b9795521b062e4299-855x1284.jpg?rect=0,1,855,1283&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/eika/",
+          "fields": {
+            "出身": "沖縄県",
+            "趣味": "サウナ/グランピング/ドライブ（助手席担当）",
+            "特技": "たくさん食べること 振り覚えがはやい"
+          }
+        },
+        {
+          "id": "ohagi",
+          "name": "OHAGI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/93f6032f4a290c9e65066d1feedb9e9aa075e6cc-399x600.jpg?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/ohagi/",
+          "fields": {
+            "出身": "大阪府",
+            "趣味": "ハロプロとバンドのライブ/ディズニーに行く/写真を撮る"
+          }
+        },
+        {
+          "id": "shizuku",
+          "name": "SHIZUKU",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/2a8e90ec4d3e62000e5b37b51bd6e58f0b56c461-1470x2204.jpg?rect=1,0,1469,2204&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/shizuku/",
+          "fields": {
+            "出身": "愛知県",
+            "趣味": "パチンコ/ライブ観戦/アニメ鑑賞/ゲーム",
+            "特技": "人の顔と名前を覚える早さ/ メンタルが強いこと/ 物事をポジティブに変換できること/ ドラムが少しできる/ お酒を沢山飲める"
+          }
+        },
+        {
+          "id": "akina",
+          "name": "AKINA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/648cfc1005b27decfc26a67ce98f6ca88b0698c8-2688x4032.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/akina/",
+          "fields": {
+            "出身": "埼玉県",
+            "趣味": "アニメ鑑賞",
+            "特技": "ヒールアンドトゥが出来ること"
+          }
+        },
+        {
+          "id": "saku",
+          "name": "SAKU",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/4aa14822e6fa2d8ae90b922765ca56316e0a21ec-1658x2487.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/saku/",
+          "fields": {
+            "出身": "大阪府",
+            "趣味": "YouTube見ること",
+            "特技": "k-popのダンスを踊る事と動画を見てダンスを覚えるのが早い事"
+          }
+        },
+        {
+          "id": "serina",
+          "name": "SERINA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/ef3bb843af7ffeeaf8127d6d54245646e6f03f6a-836x1254.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/serina/",
+          "fields": {
+            "出身": "東京都",
+            "趣味": "おうちでゴロゴロ/お散歩/美容",
+            "特技": "大食い、運がいい"
+          }
+        },
+        {
+          "id": "ayane",
+          "name": "AYANE",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/8c3b6cd2db7cb3493d39172454993f05d71e89aa-399x600.jpg?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/ayane/",
+          "fields": {
+            "出身": "兵庫県",
+            "趣味": "ダイビング/旅行"
+          }
+        },
+        {
+          "id": "hikari",
+          "name": "HIKARI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/8005bb3f2ab542a48e2bc7949f04b3b7b8477b3f-1063x1595.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/hikari/",
+          "fields": {
+            "出身": "広島県",
+            "趣味": "バイクに乗ること（大型二輪免許あり）"
+          }
+        },
+        {
+          "id": "una",
+          "name": "UNA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/bce33c902f3b9d61067d2d3e79218b7c0229c875-1706x2559.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/una/",
+          "fields": {
+            "出身": "静岡県",
+            "趣味": "サウナ/温泉/辛いもの食べること/寝ること"
+          }
+        },
+        {
+          "id": "kaho",
+          "name": "KAHO",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/12d654e3fd3955d949818af139edfd422c182053-1044x1565.jpg?rect=1,0,1043,1565&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/kaho/",
+          "fields": {
+            "出身": "千葉県",
+            "趣味": "ダンス/映画鑑賞/アニメ/ゲーム/アニメグッズ集め",
+            "特技": "ヘアメイク/メイクアップ"
+          }
+        },
+        {
+          "id": "mari",
+          "name": "MARI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/a69109696e079e4241c6ec4f725121d37dc08a21-1826x2739.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/mari/",
+          "fields": {
+            "出身": "神奈川県",
+            "趣味": "旅行、料理（アスリートフードマイスター資格所持)/ポーカー(国内外大会出場経験有)/カラオケ/ヨガ/フラダンス"
+          }
+        },
+        {
+          "id": "mai",
+          "name": "MAI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/b9854a80989d524134515a543d73bbd117475729-1321x1981.jpg?w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/mai/",
+          "fields": {
+            "出身": "東京都",
+            "趣味": "ボートレース",
+            "特技": "ボートレース"
+          }
+        },
+        {
+          "id": "junna",
+          "name": "JUNNA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/ca1cc5dbc9d740cd9117ddc3c24dff771bf32001-1013x1518.jpg?rect=1,0,1012,1518&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/junna/",
+          "fields": {
+            "出身": "埼玉県",
+            "趣味": "オラクルカードで運勢を占うこと",
+            "特技": "書道（師範）"
+          }
+        },
+        {
+          "id": "kaguya",
+          "name": "KAGUYA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/e20a4f9007205e6481928a57ec4cb3f9b42223b9-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/kaguya/",
+          "fields": {
+            "介紹": "KAGUYAは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "kotoha",
+          "name": "KOTOHA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/de3ca6cc26fecfdccb29f046bd53114f1a5587e1-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/kotoha/",
+          "fields": {
+            "介紹": "KOTOHAは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "usa",
+          "name": "USA",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/ee5b2b4d9a0dee524341d83378e25754e8a51f0e-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/usa/",
+          "fields": {
+            "介紹": "USAは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "aoi",
+          "name": "AOI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/ca7c621457007f33ee44e7b6e2db539a388a1dc6-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/aoi/",
+          "fields": {
+            "介紹": "AOIは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "rei",
+          "name": "REI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/ea343d5b62c636cc1ba57634973041aff639a6e3-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/rei/",
+          "fields": {
+            "介紹": "REIは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "yuu",
+          "name": "YUU",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/c30292fda84221f681d989f63cd7b8a53ee9a2ae-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/yuu/",
+          "fields": {
+            "介紹": "YUUは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "moeko",
+          "name": "MOEKO",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/fef0da840d8c2c25a79826410ca75a1480944064-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/moeko/",
+          "fields": {
+            "介紹": "MOEKOは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "emu",
+          "name": "EMU",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/3d320df8dc7a51ca4800609fc1c9cb76cf1751b0-860x1152.jpg?rect=46,0,768,1152&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/emu/",
+          "fields": {
+            "介紹": "EMUは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "yuri",
+          "name": "YURI",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/3664171238e85763929c153eb1c569acf884983a-1045x1307.jpg?rect=88,0,871,1307&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/yuri/",
+          "fields": {
+            "介紹": "YURIは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        },
+        {
+          "id": "lime",
+          "name": "LIME",
+          "image": "https://cdn.sanity.io/images/hk0j0004/production/376ee9c1c10b461a77fa1342bcae995be8d4c737-945x1237.jpg?rect=61,0,825,1237&w=300&h=450&q=80&fit=crop&auto=format",
+          "url": "https://superspark.tokyo/talent/lime/",
+          "fields": {
+            "介紹": "LIMEは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
+          }
+        }
+      ],
+      "plans": [
+        {
+          "id": "spark-0",
+          "name": "2階席プラン",
+          "price": 9000,
+          "detail": "VVIP席 ¥9,000（税込）2ドリンク＋チップ1,000円分 付",
+          "selectable": true
+        },
+        {
+          "id": "spark-1",
+          "name": "ど迫力前方プラン",
+          "price": 11000,
+          "detail": "SP席 ¥11,000（税込）2ドリンク＋チップ2,000円分 付",
+          "selectable": true
+        },
+        {
+          "id": "spark-2",
+          "name": "ど迫力後方プラン",
+          "price": 9000,
+          "detail": "SF席 ¥9,000（税込）2ドリンク＋チップ1,000円分 付",
+          "selectable": true
+        },
+        {
+          "id": "spark-3",
+          "name": "プレミアムソファ前方プラン",
+          "price": 11000,
+          "detail": "C席（前方） ¥11,000（税込）2ドリンク＋チップ2,000円分 付 D席（前方） ¥11,000（税込）2ドリンク＋チップ2,000円分 付",
+          "selectable": true
+        },
+        {
+          "id": "spark-4",
+          "name": "プレミアムソファ後方プラン",
+          "price": 9000,
+          "detail": "C席（後方） ¥9,000（税込）2ドリンク＋チップ1,000円分 付 D席（後方） ¥9,000（税込）2ドリンク＋チップ1,000円分 付",
+          "selectable": true
+        },
+        {
+          "id": "spark-5",
+          "name": "最前列プラン",
+          "price": 9000,
+          "detail": "A席 ¥9,000（税込）2ドリンク＋チップ1,000円分 付 B席 ¥9,000（税込）2ドリンク＋チップ1,000円分 付",
+          "selectable": true
+        },
+        {
+          "id": "spark-6",
+          "name": "自由席プラン",
+          "price": 6000,
+          "detail": "¥6,000（税込）2ドリンク＋チップ1,000円分 付",
+          "selectable": false
+        },
+        {
+          "id": "spark-7",
+          "name": "女子会プラン",
+          "price": 4000,
+          "detail": "¥4,000（税込）2ドリンク＋チップ1,000円分 付 ※自由席でのご案内となります。",
+          "selectable": false
+        }
+      ],
+      "calendar": {
+        "2026-12-19": "booking",
+        "2026-12-20": "booking",
+        "2026-12-21": "booking",
+        "2026-12-22": "booking",
+        "2026-12-23": "booking",
+        "2026-12-24": "booking",
+        "2026-12-25": "booking",
+        "2026-12-26": "booking",
+        "2026-12-27": "booking",
+        "2026-12-28": "booking",
+        "2026-12-29": "booking",
+        "2026-12-30": "booking",
+        "2026-12-31": "booking",
+        "2027-01-01": "closed",
+        "2027-01-02": "closed",
+        "2027-01-03": "closed",
+        "2027-01-04": "closed",
+        "2027-01-05": "closed",
+        "2027-01-06": "booking",
+        "2027-01-07": "booking",
+        "2027-01-08": "booking",
+        "2027-01-09": "booking",
+        "2027-01-10": "booking",
+        "2027-01-11": "booking",
+        "2027-01-12": "booking",
+        "2027-01-13": "booking",
+        "2027-01-14": "booking",
+        "2027-01-15": "booking",
+        "2027-01-16": "booking",
+        "2027-01-17": "booking",
+        "2027-01-18": "booking",
+        "2027-01-19": "booking"
+      },
+      "events": [
+        {
+          "date": "2026-12-20",
+          "title": "SALLY birthday event 1部2部3部"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "SHA-NA graduation party 3部&partyon"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "アイドル革命 vol.3"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "あやねBDイベント 1部2部3部"
+        },
+        {
+          "date": "2027-01-06",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-07",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-08",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-10",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-11",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-13",
+          "title": "第37回63angel最終オーディション(1部)"
+        },
+        {
+          "date": "2027-01-14",
+          "title": "ぴのBD(3部パリオン)"
+        },
+        {
+          "date": "2027-01-16",
+          "title": "1部貸切"
+        },
+        {
+          "date": "2027-01-17",
+          "title": "はに1周年(1部2部3部)"
+        }
+      ]
+    }
+  },
+  "schedules": [
+    {
+      "venue": "spark",
+      "performer": "HANI",
+      "date": "2027-01-17",
+      "sessions": [
+        1,
+        2,
+        3
+      ],
+      "source": "https://www.instagram.com/p/DhFNrhPR6O8/",
+      "kind": "event"
+    },
+    {
+      "venue": "spark",
+      "performer": "PINO",
+      "date": "2027-01-14",
+      "sessions": [
+        3
+      ],
+      "source": "https://www.instagram.com/p/DhFNmedxWkq/",
+      "kind": "event"
+    },
+    {
+      "venue": "spark",
+      "performer": "AYANE",
+      "date": "2026-12-28",
+      "sessions": [
+        1,
+        2,
+        3
+      ],
+      "source": "https://www.instagram.com/p/DgNXpGuSlfo/",
+      "kind": "event"
+    },
+    {
+      "venue": "spark",
+      "performer": "SALLY",
+      "date": "2026-12-20",
+      "sessions": [
+        1,
+        2,
+        3
+      ],
+      "source": "https://www.instagram.com/p/DgNXhN-SGFu/",
+      "kind": "event"
+    }
+  ],
+  "errors": {}
+}
