@@ -1,0 +1,2021 @@
+{
+  "checkedOn": "2026-12-19",
+  "notes": "公開來源索引。候選貼文需核對圖片與日期。",
+  "performers": [
+    {
+      "venue": "rokusan",
+      "id": "akanemitani",
+      "name": "美谷 朱音",
+      "officialProfile": "https://rokusanangel.jp/talent/akanemitani/",
+      "x": "https://x.com/akari_mitani17",
+      "accountSource": "https://rokusanangel.jp/talent/akanemitani/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/akari_mitani17/status/2127624971111547240",
+          "images": [
+            "https://pbs.twimg.com/media/HYbXokbaoAAkAxK.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-01T04:44:57.130000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T13:44:57.130000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/akanemitani0415/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ichigo",
+      "name": "Ichigo",
+      "officialProfile": "https://rokusanangel.jp/talent/ichigo/",
+      "x": "https://x.com/yume_itan",
+      "accountSource": "https://rokusanangel.jp/talent/ichigo/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/ichigo_burlesquetokyo/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "minori",
+      "name": "Minori",
+      "officialProfile": "https://rokusanangel.jp/talent/minori/",
+      "x": "https://x.com/minori47404229",
+      "accountSource": "https://rokusanangel.jp/talent/minori/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/minori_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "sora",
+      "name": "Sora",
+      "officialProfile": "https://rokusanangel.jp/talent/sora/",
+      "x": "https://x.com/sora_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/sora/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/sora_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ribon",
+      "name": "Ribon",
+      "officialProfile": "https://rokusanangel.jp/talent/ribon/",
+      "x": "https://x.com/ribon_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/ribon/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/ribon_burlesque/status/2125900079274053985",
+          "images": [
+            "https://pbs.twimg.com/media/HYC22ftacAA5Sqv.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-26T10:30:50.869000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-26T19:30:50.869000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/ribon_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "siori",
+      "name": "Siori",
+      "officialProfile": "https://rokusanangel.jp/talent/siori/",
+      "x": "https://x.com/siori_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/siori/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/siori_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "minnie",
+      "name": "Minnie",
+      "officialProfile": "https://rokusanangel.jp/talent/minnie/",
+      "x": "https://x.com/minnie_blq",
+      "accountSource": "https://rokusanangel.jp/talent/minnie/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/minnie_burlesqe/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ibuki",
+      "name": "Ibuki",
+      "officialProfile": "https://rokusanangel.jp/talent/ibuki/",
+      "x": "https://x.com/ibuki_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/ibuki/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/ibuki_burlesque/status/2127790294292906361",
+          "images": [
+            "https://pbs.twimg.com/media/HYdtg2sbsAAOzPI.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYdtg28bsAA9_ht.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYdtg27bYAAm8lQ.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-01T15:41:53.248000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-02T00:41:53.248000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/ibuki_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "amina",
+      "name": "Amina",
+      "officialProfile": "https://rokusanangel.jp/talent/amina/",
+      "x": "https://x.com/amina_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/amina/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/amina_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "choco",
+      "name": "Choco",
+      "officialProfile": "https://rokusanangel.jp/talent/choco/",
+      "x": "https://x.com/choco_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/choco/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/choco_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "futaba",
+      "name": "Futaba",
+      "officialProfile": "https://rokusanangel.jp/talent/futaba/",
+      "x": "https://x.com/futababurlesque",
+      "accountSource": "https://rokusanangel.jp/talent/futaba/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/futaba_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "puni",
+      "name": "Puni",
+      "officialProfile": "https://rokusanangel.jp/talent/puni/",
+      "x": "https://x.com/puni_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/puni/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/puni_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "tsubaki",
+      "name": "Tsubaki",
+      "officialProfile": "https://rokusanangel.jp/talent/tsubaki/",
+      "x": "https://x.com/tsubaki_blq",
+      "accountSource": "https://rokusanangel.jp/talent/tsubaki/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/tsubaki_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "mina",
+      "name": "Mina",
+      "officialProfile": "https://rokusanangel.jp/talent/mina/",
+      "x": "https://x.com/mina_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/mina/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/mina_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "hana",
+      "name": "Hana",
+      "officialProfile": "https://rokusanangel.jp/talent/hana/",
+      "x": "https://x.com/hana_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/hana/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/hana_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "mirei",
+      "name": "Mirei",
+      "officialProfile": "https://rokusanangel.jp/talent/mirei/",
+      "x": "https://x.com/mirei_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/mirei/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/mirei_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "nano",
+      "name": "Nano",
+      "officialProfile": "https://rokusanangel.jp/talent/nano/",
+      "x": "https://x.com/nano_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/nano/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/nano_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "chino",
+      "name": "Chino",
+      "officialProfile": "https://rokusanangel.jp/talent/chino/",
+      "x": "https://x.com/chino_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/chino/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/chino_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "yua",
+      "name": "Yua",
+      "officialProfile": "https://rokusanangel.jp/talent/yua/",
+      "x": "https://x.com/yua_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/yua/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/yua_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "yume",
+      "name": "Yume",
+      "officialProfile": "https://rokusanangel.jp/talent/yume/",
+      "x": "https://x.com/yume_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/yume/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/yume_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "rumi",
+      "name": "Rumi",
+      "officialProfile": "https://rokusanangel.jp/talent/rumi/",
+      "x": "https://x.com/rumi_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/rumi/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/rumi_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ranka",
+      "name": "Ranka",
+      "officialProfile": "https://rokusanangel.jp/talent/ranka/",
+      "x": "https://x.com/ranka_blq",
+      "accountSource": "https://rokusanangel.jp/talent/ranka/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/ranka_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "mone",
+      "name": "Mone",
+      "officialProfile": "https://rokusanangel.jp/talent/mone/",
+      "x": "https://x.com/mone_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/mone/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/mone_burlesque/status/2126248129448341677",
+          "images": [
+            "https://pbs.twimg.com/media/HYHzZeyaUAAb6iX.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYHzZeyaEAAG4Bo.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-27T09:33:52.497000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-27T18:33:52.497000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/mone_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "misuzu",
+      "name": "Misuzu",
+      "officialProfile": "https://rokusanangel.jp/talent/misuzu/",
+      "x": "https://x.com/misuzu_blq",
+      "accountSource": "https://rokusanangel.jp/talent/misuzu/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/misuzu_blq/status/2125898674983338458",
+          "images": [
+            "https://pbs.twimg.com/media/HYC1kVTbgAA51LO.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYC1kVSaMAATT3N.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-26T10:25:16.060000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-26T19:25:16.060000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/misuzu_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "miu",
+      "name": "Miu",
+      "officialProfile": "https://rokusanangel.jp/talent/miu/",
+      "x": "https://x.com/miu_burlesque_",
+      "accountSource": "https://rokusanangel.jp/talent/miu/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/miu_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ebi",
+      "name": "Ebi",
+      "officialProfile": "https://rokusanangel.jp/talent/ebi/",
+      "x": "https://x.com/ebi_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/ebi/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/ebi_burlesque/status/2127299562062987473",
+          "images": [
+            "https://pbs.twimg.com/media/HYWvrSrbYAADWzP.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T07:11:53.567000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-30T16:11:53.567000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/ebi_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "urara",
+      "name": "Urara",
+      "officialProfile": "https://rokusanangel.jp/talent/urara/",
+      "x": "https://x.com/urara_blq",
+      "accountSource": "https://rokusanangel.jp/talent/urara/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/urara_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "beru",
+      "name": "Beru",
+      "officialProfile": "https://rokusanangel.jp/talent/beru/",
+      "x": "https://x.com/beru_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/beru/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/beru_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "kirari",
+      "name": "Kirari",
+      "officialProfile": "https://rokusanangel.jp/talent/kirari/",
+      "x": "https://x.com/kirari_blq",
+      "accountSource": "https://rokusanangel.jp/talent/kirari/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/kirari_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "yamato",
+      "name": "Yamato",
+      "officialProfile": "https://rokusanangel.jp/talent/yamato/",
+      "x": "https://x.com/yamato_blq",
+      "accountSource": "https://rokusanangel.jp/talent/yamato/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/yamato_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "misa",
+      "name": "Misa",
+      "officialProfile": "https://rokusanangel.jp/talent/misa/",
+      "x": "https://x.com/misa_burlesque_",
+      "accountSource": "https://rokusanangel.jp/talent/misa/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/misa_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "riina",
+      "name": "Riina",
+      "officialProfile": "https://rokusanangel.jp/talent/riina/",
+      "x": "https://x.com/riina_blq",
+      "accountSource": "https://rokusanangel.jp/talent/riina/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/riina_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ruu",
+      "name": "Ruu",
+      "officialProfile": "https://rokusanangel.jp/talent/ruu/",
+      "x": "https://x.com/ruu_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/ruu/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/ruu_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "selena",
+      "name": "Selena",
+      "officialProfile": "https://rokusanangel.jp/talent/selena/",
+      "x": "https://x.com/selena_blq",
+      "accountSource": "https://rokusanangel.jp/talent/selena/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/selena_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "mitsuri",
+      "name": "Mitsuri",
+      "officialProfile": "https://rokusanangel.jp/talent/mitsuri/",
+      "x": "https://x.com/mitsuri_blq",
+      "accountSource": "https://rokusanangel.jp/talent/mitsuri/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/mitsuri_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "maika",
+      "name": "Maika",
+      "officialProfile": "https://rokusanangel.jp/talent/maika/",
+      "x": "https://x.com/maika_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/maika/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/maika_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ami",
+      "name": "Ami",
+      "officialProfile": "https://rokusanangel.jp/talent/ami/",
+      "x": "https://x.com/ami_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/ami/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/ami_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "tina",
+      "name": "Tina",
+      "officialProfile": "https://rokusanangel.jp/talent/tina/",
+      "x": "https://x.com/tina_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/tina/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/tina_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "aina",
+      "name": "Aina",
+      "officialProfile": "https://rokusanangel.jp/talent/aina/",
+      "x": "https://x.com/aina_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/aina/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/aina_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "anri",
+      "name": "Anri",
+      "officialProfile": "https://rokusanangel.jp/talent/anri/",
+      "x": "https://x.com/anri_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/anri/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/anri_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "nachanmanatsu",
+      "name": "Nachan(Manatsu)",
+      "officialProfile": "https://rokusanangel.jp/talent/nachanmanatsu/",
+      "x": "https://x.com/nachan_blq",
+      "accountSource": "https://rokusanangel.jp/talent/nachanmanatsu/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/nachan_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ako",
+      "name": "Ako",
+      "officialProfile": "https://rokusanangel.jp/talent/ako/",
+      "x": "https://x.com/ako_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/ako/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/ako_burlesque/status/2126003801396228491",
+          "images": [
+            "https://pbs.twimg.com/media/HYEVL8Ya4AA7fxM.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYEVL88bIAArhUv.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYEVL8cbcAA5vEk.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-26T17:23:00.150000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-27T02:23:00.150000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/ako_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "remi",
+      "name": "Remi",
+      "officialProfile": "https://rokusanangel.jp/talent/remi/",
+      "x": "https://x.com/remi_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/remi/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/remi_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "madoka",
+      "name": "Madoka",
+      "officialProfile": "https://rokusanangel.jp/talent/madoka/",
+      "x": "https://x.com/madoka_blq",
+      "accountSource": "https://rokusanangel.jp/talent/madoka/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/madoka_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "yuka",
+      "name": "Yuka",
+      "officialProfile": "https://rokusanangel.jp/talent/yuka/",
+      "x": "https://x.com/yuka_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/yuka/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/yuka_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "kanade",
+      "name": "Kanade",
+      "officialProfile": "https://rokusanangel.jp/talent/kanade/",
+      "x": "https://x.com/kanade_blq",
+      "accountSource": "https://rokusanangel.jp/talent/kanade/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/kanade_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "konatsu",
+      "name": "Konatsu",
+      "officialProfile": "https://rokusanangel.jp/talent/konatsu/",
+      "x": "https://x.com/konatsu_blq",
+      "accountSource": "https://rokusanangel.jp/talent/konatsu/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/konatsu_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "izumi",
+      "name": "Izumi",
+      "officialProfile": "https://rokusanangel.jp/talent/izumi/",
+      "x": "https://x.com/izumi_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/izumi/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/izumi_burlesque/status/2127639125717373261",
+          "images": [
+            "https://pbs.twimg.com/media/HYbkgQjaEAEwoxZ.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-01T05:41:11.851000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T14:41:11.851000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/izumi_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "fuyuka",
+      "name": "Fuyuka",
+      "officialProfile": "https://rokusanangel.jp/talent/fuyuka/",
+      "x": "https://x.com/fuyuka_blq",
+      "accountSource": "https://rokusanangel.jp/talent/fuyuka/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/fuyuka_blq/status/2127533782890950785",
+          "images": [
+            "https://pbs.twimg.com/media/HYaEsusbAAEgf8b.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T22:42:36.164000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T07:42:36.164000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/fuyuka_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "kana",
+      "name": "Kana",
+      "officialProfile": "https://rokusanangel.jp/talent/kana/",
+      "x": "https://x.com/kana_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/kana/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2027-01",
+          "url": "https://x.com/kana_burlesque/status/2134016643957465322",
+          "images": [],
+          "publishedAt": "2026-12-18T20:03:10.688000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-19T05:03:10.688000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/kana_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "cookie",
+      "name": "Cookie",
+      "officialProfile": "https://rokusanangel.jp/talent/cookie/",
+      "x": "https://x.com/cookie_blq",
+      "accountSource": "https://rokusanangel.jp/talent/cookie/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/cookie_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "ito",
+      "name": "Ito",
+      "officialProfile": "https://rokusanangel.jp/talent/ito/",
+      "x": "https://x.com/ito_blq",
+      "accountSource": "https://rokusanangel.jp/talent/ito/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/ito_blq/status/2127965363052937233",
+          "images": [
+            "https://pbs.twimg.com/media/HYgNNgjaUAAJlTI.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYgNNgybkAAoThZ.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-02T03:17:32.893000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-02T12:17:32.893000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/ito_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "kurumi",
+      "name": "Kurumi",
+      "officialProfile": "https://rokusanangel.jp/talent/kurumi/",
+      "x": "https://x.com/kurumi_blq",
+      "accountSource": "https://rokusanangel.jp/talent/kurumi/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/kurumi_blq/status/2125774066586136681",
+          "images": [
+            "https://pbs.twimg.com/media/HYBEPvwacAAvzix.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-26T02:10:07.103000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-26T11:10:07.103000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/kurumi_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "mugi",
+      "name": "Mugi",
+      "officialProfile": "https://rokusanangel.jp/talent/mugi/",
+      "x": "https://x.com/mugi_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/mugi/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/mugi_burlesque/status/2126010815186980969",
+          "images": [
+            "https://pbs.twimg.com/media/HYEbkYSbYAAzVaj.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-26T17:50:52.368000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-27T02:50:52.368000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/mugiburlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "azusa",
+      "name": "Azusa",
+      "officialProfile": "https://rokusanangel.jp/talent/azusa/",
+      "x": "https://x.com/azusa_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/azusa/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/azusa_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "anzu",
+      "name": "Anzu",
+      "officialProfile": "https://rokusanangel.jp/talent/anzu/",
+      "x": "https://x.com/anzu_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/anzu/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/anzu_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "himika",
+      "name": "Himika",
+      "officialProfile": "https://rokusanangel.jp/talent/himika/",
+      "x": "https://x.com/himika_blq",
+      "accountSource": "https://rokusanangel.jp/talent/himika/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/himika_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "kanami",
+      "name": "Kanami",
+      "officialProfile": "https://rokusanangel.jp/talent/kanami/",
+      "x": "https://x.com/kanami_blq",
+      "accountSource": "https://rokusanangel.jp/talent/kanami/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/kanami_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "riko",
+      "name": "Riko",
+      "officialProfile": "https://rokusanangel.jp/talent/riko/",
+      "x": "https://x.com/riko_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/riko/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/riko_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "itsuki",
+      "name": "Itsuki",
+      "officialProfile": "https://rokusanangel.jp/talent/itsuki/",
+      "x": "https://x.com/itsuki_blq",
+      "accountSource": "https://rokusanangel.jp/talent/itsuki/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/itsuki_blq/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "karina",
+      "name": "Karina",
+      "officialProfile": "https://rokusanangel.jp/talent/karina/",
+      "x": "https://x.com/karina_blq",
+      "accountSource": "https://rokusanangel.jp/talent/karina/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/karina_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "maya",
+      "name": "Maya",
+      "officialProfile": "https://rokusanangel.jp/talent/maya/",
+      "x": "https://x.com/maya_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/maya/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/maya_burlesque/status/2128037833109913876",
+          "images": [
+            "https://pbs.twimg.com/media/HYhPIWnasAAHnWC.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-02T08:05:31.101000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-02T17:05:31.101000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/maya_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified",
+      "instagramHighlights": [
+        {
+          "title": "SCHEDULE",
+          "url": "https://www.instagram.com/stories/highlights/18017937674807577/",
+          "platform": "Instagram",
+          "observedOn": "2026-12-19",
+          "publishedAt": null,
+          "scheduleMonth": null,
+          "status": "login-required-to-review"
+        }
+      ]
+    },
+    {
+      "venue": "rokusan",
+      "id": "ruka",
+      "name": "Ruka",
+      "officialProfile": "https://rokusanangel.jp/talent/ruka/",
+      "x": "https://x.com/ruka_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/ruka/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/ruka_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "shui",
+      "name": "Shui",
+      "officialProfile": "https://rokusanangel.jp/talent/shui/",
+      "x": "https://x.com/shui_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/shui/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/shui_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "leti",
+      "name": "Leti",
+      "officialProfile": "https://rokusanangel.jp/talent/leti/",
+      "x": "https://x.com/leti_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/leti/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/leti_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "rai",
+      "name": "Rai",
+      "officialProfile": "https://rokusanangel.jp/talent/rai/",
+      "x": "https://x.com/rai_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/rai/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/rai_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "haruna",
+      "name": "Haruna",
+      "officialProfile": "https://rokusanangel.jp/talent/haruna/",
+      "x": "https://x.com/haruna_blq",
+      "accountSource": "https://rokusanangel.jp/talent/haruna/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/haruna_blq/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "miyuki",
+      "name": "Miyuki",
+      "officialProfile": "https://rokusanangel.jp/talent/miyuki/",
+      "x": "https://x.com/miyuki_blq",
+      "accountSource": "https://rokusanangel.jp/talent/miyuki/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/miyuki_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "asahi",
+      "name": "Asahi",
+      "officialProfile": "https://rokusanangel.jp/talent/asahi/",
+      "x": "https://x.com/asahi_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/asahi/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/asahi_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "sarara",
+      "name": "Sarara",
+      "officialProfile": "https://rokusanangel.jp/talent/sarara/",
+      "x": "https://x.com/sarara_blq",
+      "accountSource": "https://rokusanangel.jp/talent/sarara/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/sarara_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "yui",
+      "name": "Yui",
+      "officialProfile": "https://rokusanangel.jp/talent/yui/",
+      "x": "https://x.com/yui_burlesque__",
+      "accountSource": "https://rokusanangel.jp/talent/yui/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/yui_blq/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "rin",
+      "name": "Rin",
+      "officialProfile": "https://rokusanangel.jp/talent/rin/",
+      "x": "https://x.com/rin_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/rin/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/rin_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "rui",
+      "name": "Rui",
+      "officialProfile": "https://rokusanangel.jp/talent/rui/",
+      "x": "https://x.com/rui_burlesque_",
+      "accountSource": "https://rokusanangel.jp/talent/rui/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/rui_burlesque_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "niji",
+      "name": "Niji",
+      "officialProfile": "https://rokusanangel.jp/talent/niji/",
+      "x": "https://x.com/niji_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/niji/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/niji_burlesque/status/2127191736632111483",
+          "images": [
+            "https://pbs.twimg.com/media/HYVNm7mbwAA1pP-.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T00:03:25.981000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-30T09:03:25.981000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/niji_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "kai",
+      "name": "Kai",
+      "officialProfile": "https://rokusanangel.jp/talent/kai/",
+      "x": "https://x.com/kai_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/kai/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/kai_burlesque/status/2126182951717396674",
+          "images": [
+            "https://pbs.twimg.com/media/HYG4H7YaMAAe0Gx.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-27T05:14:52.915000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-27T14:14:52.915000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/kai_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "koto",
+      "name": "Koto",
+      "officialProfile": "https://rokusanangel.jp/talent/koto/",
+      "x": "https://x.com/koto_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/koto/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/koto_burlesque/status/2125718261816033599",
+          "images": [
+            "https://pbs.twimg.com/media/HYARfhqawAAxUOU.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYARfhlboAAYyPf.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-25T22:28:22.209000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-26T07:28:22.209000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/koto_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "kei",
+      "name": "Kei",
+      "officialProfile": "https://rokusanangel.jp/talent/kei/",
+      "x": "https://x.com/kei_burlesque",
+      "accountSource": "https://rokusanangel.jp/talent/kei/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/kei_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "tsumugi",
+      "name": "Tsumugi",
+      "officialProfile": "https://rokusanangel.jp/talent/tsumugi/",
+      "x": "https://x.com/tsumugi_blq",
+      "accountSource": "https://rokusanangel.jp/talent/tsumugi/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/tsumugi_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "rokusan",
+      "id": "maho",
+      "name": "Maho",
+      "officialProfile": "https://rokusanangel.jp/talent/maho/",
+      "x": "https://x.com/maho_burlesque_",
+      "accountSource": "https://rokusanangel.jp/talent/maho/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/maho_burlesque/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "lilica",
+      "name": "LILICA",
+      "officialProfile": "https://superspark.tokyo/talent/lilica/",
+      "x": "https://x.com/lilica_spark",
+      "accountSource": "https://superspark.tokyo/talent/lilica/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/lilica_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "tsukino",
+      "name": "TSUKINO",
+      "officialProfile": "https://superspark.tokyo/talent/tsukino/",
+      "x": "https://x.com/tsukino_partyon",
+      "accountSource": "https://superspark.tokyo/talent/tsukino/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/tsukino_superspark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "mio",
+      "name": "MIO",
+      "officialProfile": "https://superspark.tokyo/talent/mio/",
+      "x": "https://x.com/mio_spark_",
+      "accountSource": "https://superspark.tokyo/talent/mio/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/mio_spark_/status/2127858816654168491",
+          "images": [
+            "https://pbs.twimg.com/media/HYesTg2bcAEplxS.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYesTg3a0AAcRTB.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-01T20:14:10.252000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-02T05:14:10.252000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        },
+        {
+          "month": "2026-12",
+          "url": "https://x.com/mio_spark_/status/2127355172343177715",
+          "images": [
+            "https://pbs.twimg.com/media/HYXiP5_aMAATzyI.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T10:52:52.091000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-30T19:52:52.091000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/mio_spark_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "sally",
+      "name": "SALLY",
+      "officialProfile": "https://superspark.tokyo/talent/sally/",
+      "x": "https://x.com/spark__sally",
+      "accountSource": "https://superspark.tokyo/talent/sally/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/sally_superspark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "uraraspark",
+      "name": "URARA",
+      "officialProfile": "https://superspark.tokyo/talent/uraraspark/",
+      "x": "https://x.com/urara_spark_",
+      "accountSource": "https://superspark.tokyo/talent/uraraspark/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/urara_spark_/status/2127263727485636697",
+          "images": [
+            "https://pbs.twimg.com/media/HYWPFOmaIAA825i.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYWPFOYaQAAAaT9.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T04:49:29.938000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-30T13:49:29.938000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/urara_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "moka",
+      "name": "MOKA",
+      "officialProfile": "https://superspark.tokyo/talent/moka/",
+      "x": "https://x.com/m_partyon",
+      "accountSource": "https://superspark.tokyo/talent/moka/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/m_partyon/status/2127511950276087953",
+          "images": [
+            "https://pbs.twimg.com/media/HYZw1yRbQAEF82D.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T21:15:50.863000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T06:15:50.863000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/mokamaru_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "osuzu",
+      "name": "OSUZU",
+      "officialProfile": "https://superspark.tokyo/talent/osuzu/",
+      "x": "https://x.com/osuzu_spark",
+      "accountSource": "https://www.twstalker.com/osuzu_spark",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "satsuki-2",
+      "name": "SATSUKI",
+      "officialProfile": "https://superspark.tokyo/talent/satsuki-2/",
+      "x": "https://x.com/satsuki_spark",
+      "accountSource": "https://superspark.tokyo/talent/satsuki-2/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/satsuki_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "amo",
+      "name": "AMO",
+      "officialProfile": "https://superspark.tokyo/talent/amo/",
+      "x": "https://x.com/amo_spark_",
+      "accountSource": "https://superspark.tokyo/talent/amo/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/amo_spark_/status/2128162081614839809",
+          "images": [
+            "https://pbs.twimg.com/media/HYjAIjYbwAIozKx.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-02T16:19:14.253000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-03T01:19:14.253000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/amo_spark_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "anna",
+      "name": "ANNA",
+      "officialProfile": "https://superspark.tokyo/talent/anna/",
+      "x": "https://x.com/anna_spark_",
+      "accountSource": "https://superspark.tokyo/talent/anna/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/anna_spark_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "rian",
+      "name": "LIAN",
+      "officialProfile": "https://superspark.tokyo/talent/rian/",
+      "x": "https://x.com/lian_spark",
+      "accountSource": "https://superspark.tokyo/talent/rian/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/lian_spark/status/2127309890880438754",
+          "images": [
+            "https://pbs.twimg.com/media/HYW5EVqaUAAE0V5.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T07:52:56.149000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-30T16:52:56.149000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/lian_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "eika",
+      "name": "EIKA",
+      "officialProfile": "https://superspark.tokyo/talent/eika/",
+      "x": "https://x.com/eika_spark",
+      "accountSource": "https://superspark.tokyo/talent/eika/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/eika_spark/status/2127434871941574822",
+          "images": [
+            "https://pbs.twimg.com/media/HYYqvUGa8AA2qkZ.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYYqvUEasAAFSo6.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T16:09:33.956000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T01:09:33.956000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/eika_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "ohagi",
+      "name": "OHAGI",
+      "officialProfile": "https://superspark.tokyo/talent/ohagi/",
+      "x": "https://x.com/ohagi_spark",
+      "accountSource": "https://superspark.tokyo/talent/ohagi/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/ohagi_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "shizuku",
+      "name": "SHIZUKU",
+      "officialProfile": "https://superspark.tokyo/talent/shizuku/",
+      "x": "https://x.com/shizuku_spark",
+      "accountSource": "https://superspark.tokyo/talent/shizuku/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/shizuku_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "akina",
+      "name": "AKINA",
+      "officialProfile": "https://superspark.tokyo/talent/akina/",
+      "x": "https://x.com/akina_spark",
+      "accountSource": "https://superspark.tokyo/talent/akina/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/akina_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "saku",
+      "name": "SAKU",
+      "officialProfile": "https://superspark.tokyo/talent/saku/",
+      "x": "https://x.com/saku_spark",
+      "accountSource": "https://superspark.tokyo/talent/saku/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/saku_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "serina",
+      "name": "SERINA",
+      "officialProfile": "https://superspark.tokyo/talent/serina/",
+      "x": "https://x.com/serina_spark",
+      "accountSource": "https://superspark.tokyo/talent/serina/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/serina_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "ayane",
+      "name": "AYANE",
+      "officialProfile": "https://superspark.tokyo/talent/ayane/",
+      "x": "https://x.com/ayane_spark",
+      "accountSource": "https://superspark.tokyo/talent/ayane/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/ayane_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "hikari",
+      "name": "HIKARI",
+      "officialProfile": "https://superspark.tokyo/talent/hikari/",
+      "x": "https://x.com/hikari_spark",
+      "accountSource": "https://superspark.tokyo/talent/hikari/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/hikari_spark/status/2130699580748833263",
+          "images": [
+            "https://pbs.twimg.com/media/HZHD-cCaUAI93Y9.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-09T16:22:21.191000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-10T01:22:21.191000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/hikari_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "una",
+      "name": "UNA",
+      "officialProfile": "https://superspark.tokyo/talent/una/",
+      "x": "https://x.com/una_spark",
+      "accountSource": "https://superspark.tokyo/talent/una/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/una_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "kaho",
+      "name": "KAHO",
+      "officialProfile": "https://superspark.tokyo/talent/kaho/",
+      "x": "https://x.com/kaho_spark",
+      "accountSource": "https://superspark.tokyo/talent/kaho/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/kaho_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "mari",
+      "name": "MARI",
+      "officialProfile": "https://superspark.tokyo/talent/mari/",
+      "x": "https://x.com/mari_spark_",
+      "accountSource": "https://superspark.tokyo/talent/mari/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/mari_spark_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "mai",
+      "name": "MAI",
+      "officialProfile": "https://superspark.tokyo/talent/mai/",
+      "x": "https://x.com/mai_spark_",
+      "accountSource": "https://superspark.tokyo/talent/mai/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/mai_spark_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "junna",
+      "name": "JUNNA",
+      "officialProfile": "https://superspark.tokyo/talent/junna/",
+      "x": "https://x.com/junna_spark",
+      "accountSource": "https://www.twstalker.com/junna_spark",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/junna_spark/status/2127513399806636105",
+          "images": [
+            "https://pbs.twimg.com/media/HYZyJ7saQAAwE-P.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYZyJ7tbYAATlDu.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYZyJ7raMAAXoZl.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYZyJ7rbkAAM43P.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T21:21:36.458000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T06:21:36.458000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "kaguya",
+      "name": "KAGUYA",
+      "officialProfile": "https://superspark.tokyo/talent/kaguya/",
+      "x": "https://x.com/kaguya_spark",
+      "accountSource": "https://superspark.tokyo/talent/kaguya/",
+      "indexStatus": "unavailable",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/kaguya_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "kotoha",
+      "name": "KOTOHA",
+      "officialProfile": "https://superspark.tokyo/talent/kotoha/",
+      "x": "https://x.com/kotoha_spark",
+      "accountSource": "https://superspark.tokyo/talent/kotoha/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/kotoha_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "usa",
+      "name": "USA",
+      "officialProfile": "https://superspark.tokyo/talent/usa/",
+      "x": "https://x.com/usa_spark_",
+      "accountSource": "https://superspark.tokyo/talent/usa/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/usa_spark_/status/2126947050063548817",
+          "images": [
+            "https://pbs.twimg.com/media/HYRvEazbIAAmVoA.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-29T07:51:08.157000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-11-29T16:51:08.157000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/usa_spark_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "aoi",
+      "name": "AOI",
+      "officialProfile": "https://superspark.tokyo/talent/aoi/",
+      "x": "https://x.com/aoi_spark_",
+      "accountSource": "https://superspark.tokyo/talent/aoi/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/aoi_spark_/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "rei",
+      "name": "REI",
+      "officialProfile": "https://superspark.tokyo/talent/rei/",
+      "x": "https://x.com/rei1201_spark",
+      "accountSource": "https://superspark.tokyo/talent/rei/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/rei1201_spark/status/2127465478692172028",
+          "images": [
+            "https://pbs.twimg.com/media/HYZGk2OawAAGx4Q.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYZGk2SboAADK42.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T18:11:11.174000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T03:11:11.174000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/rei1201_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "yuu",
+      "name": "YUU",
+      "officialProfile": "https://superspark.tokyo/talent/yuu/",
+      "x": "https://x.com/yu_u_spark",
+      "accountSource": "https://superspark.tokyo/talent/yuu/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/yu_u_spark/status/2127638237103718822",
+          "images": [
+            "https://pbs.twimg.com/media/HYbjsdBbEAAx8WD.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYbjsdAaMAA2aUW.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-01T05:37:39.989000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T14:37:39.989000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/yuu_spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "moeko",
+      "name": "MOEKO",
+      "officialProfile": "https://superspark.tokyo/talent/moeko/",
+      "x": "https://x.com/moeko_supasupa",
+      "accountSource": "https://superspark.tokyo/talent/moeko/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/moeko.superspark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "emu",
+      "name": "EMU",
+      "officialProfile": "https://superspark.tokyo/talent/emu/",
+      "x": "https://x.com/emu_spark",
+      "accountSource": "https://superspark.tokyo/talent/emu/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/emu_spark/status/2127437124274393197",
+          "images": [
+            "https://pbs.twimg.com/media/HYYsyBUasAAR17L.jpg?name=orig",
+            "https://pbs.twimg.com/media/HYYsyBSbEAAm_cF.jpg?name=orig"
+          ],
+          "publishedAt": "2026-11-30T16:18:30.954000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-01T01:18:30.954000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/emu._spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "yuri",
+      "name": "YURI",
+      "officialProfile": "https://superspark.tokyo/talent/yuri/",
+      "x": "https://x.com/yuri_spark__",
+      "accountSource": "https://superspark.tokyo/talent/yuri/",
+      "indexStatus": "read",
+      "candidates": [
+        {
+          "month": "2026-12",
+          "url": "https://x.com/yuri_spark__/status/2128477037086310429",
+          "images": [
+            "https://pbs.twimg.com/media/HYnelPsa4AAYrbj.jpg?name=orig"
+          ],
+          "publishedAt": "2026-12-03T13:10:45.489000+00:00",
+          "review": "candidate",
+          "publishedAtJapan": "2026-12-03T22:10:45.489000+09:00",
+          "platform": "X",
+          "sessionScope": "unverified"
+        }
+      ],
+      "instagramProfiles": [
+        "https://www.instagram.com/yuri__spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    },
+    {
+      "venue": "spark",
+      "id": "lime",
+      "name": "LIME",
+      "officialProfile": "https://superspark.tokyo/talent/lime/",
+      "x": "https://x.com/lime__spark",
+      "accountSource": "https://superspark.tokyo/talent/lime/",
+      "indexStatus": "read",
+      "candidates": [],
+      "instagramProfiles": [
+        "https://www.instagram.com/lime._spark/"
+      ],
+      "instagramScheduleStatus": "not-verified"
+    }
+  ],
+  "primaryScheduleSource": {
+    "platform": "X",
+    "account": "https://x.com/azarashipuni2",
+    "examplePost": "https://x.com/azarashipuni2/status/2126739998854820262",
+    "publishedAtJapan": "2026-11-29T03:08:00+09:00",
+    "sheet": "https://docs.google.com/spreadsheets/d/1M_PbG2oZ2K1lJhSpQU0rE4Z0g6Qpk7uHH2zLniCCl5U/edit",
+    "kind": "third-party-aggregate",
+    "review": "pending"
+  }
+}

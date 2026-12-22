@@ -34,3 +34,6 @@ Always validate imports and preserve last successful data. Never invent schedule
 
 ## Assumptions
 Private use among friends. Seat views are schematic. Public social posts may require manual review. GitHub Pages requires publicly accessible output. Source images remain linked to official hosts.
+
+## Monthly aggregate synchronization
+Poll the public monthly aggregate daily with existing synchronization. Discover spreadsheet links from the public @azarashipuni2 announcement index, validate month and venue tabs, and retain the last successful snapshot on failure. Show third-party provenance, source publication time and last fetch time. Treat unmarked sessions as unknown and explicit 1,2部 as sessions 1 and 2 for that cell. Individual reviewed announcements take precedence. Instagram highlights remain manual follow-up.

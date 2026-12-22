@@ -1,6 +1,6 @@
 export const venues = ['rokusan', 'spark'] as const;
 export type Venue = typeof venues[number];
-export type Schedule = { venue: Venue; performer: string; date: string; sessions: number[]; source: string; kind?: 'event' | 'shift'; reviewedAt?: string };
+export type Schedule = { venue: Venue; performer: string; date: string; sessions: number[]; source: string; kind?: 'event' | 'shift' | 'aggregate'; reviewedAt?: string; publishedAt?: string; fetchedAt?: string };
 export type Profile = { id: string; name: string; image: string; url: string; fields: Record<string, string> };
 export type Plan = { id: string; name: string; price: number; detail: string; selectable: boolean };
 export type Seat = { id: string; x: number; y: number; floor: number; planId: string };
@@ -8,7 +8,7 @@ export type VenueData = {
   updatedAt: string; profiles: Profile[]; plans: Plan[];
   calendar: Record<string, 'booking' | 'closed'>; events: { date: string; title: string }[];
 };
-export type Snapshot = { venues: Partial<Record<Venue, VenueData>>; schedules: Schedule[]; errors: Partial<Record<Venue, string>> };
+export type Snapshot = { venues: Partial<Record<Venue, VenueData>>; schedules: Schedule[]; errors: Partial<Record<Venue | 'aggregate', string>>; aggregate?: {sheetId: string; source: string; post?: string; publishedAt?: string; fetchedAt: string; month: string} };
 
 export function japanDate(date: Date): string {
   return new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);

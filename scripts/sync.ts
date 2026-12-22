@@ -9,6 +9,8 @@ async function download(url: string): Promise<string> {
   const { stdout } = await run('curl', ['--fail', '--location', '--silent', '--show-error', '--max-time', '30', '--user-agent', '63AngelsPublicIndexer/1.0', url], { maxBuffer: 15_000_000 });
   return stdout;
 }
+import { syncAggregate } from './sync-aggregate';
+
 const path = 'data/snapshot.json';
 let snapshot: Snapshot;
 try { snapshot = JSON.parse(await readFile(path, 'utf8')); }
@@ -55,6 +57,7 @@ for (const venue of venues) {
     console.error(venue, error instanceof Error ? error.message : error);
   }
 }
+await syncAggregate(snapshot, month);
 await writeFile(path + '.tmp', JSON.stringify(snapshot, null, 2) + '\n');
 await rename(path + '.tmp', path);
 if (!successes) process.exitCode = 1;

@@ -57,7 +57,7 @@ function ProfileDialog({profile, venue, schedules, today, onClose}: {profile: Pr
           {weekdays.map(d => <span key={d}>{d}</span>)}
           {calendarCells(month).map((date,i) => <span key={date || 'blank'+i} className={visible.some(r => r.date === date) ? 'marked' : ''}>{date ? Number(date.slice(-2)) : ''}</span>)}
         </div>
-        {visible.length ? visible.map(r => <p key={r.date}>{r.date} · 第 {r.sessions.join('、')} 場 · {r.kind === 'event' ? '活動公告' : '出勤'} <External href={r.source}>來源</External></p>) : <p className="muted">此月份尚無已收錄的班表。</p>}
+        {visible.length ? visible.map(r => <p key={r.date}>{r.date} · {r.sessions.length ? '第 ' + r.sessions.join('、') + ' 場' : '場次未公布'} · {r.kind === 'event' ? '活動公告' : r.kind === 'aggregate' ? '第三方彙整' : '出勤'} <External href={r.source}>來源</External></p>) : <p className="muted">此月份尚無已收錄的班表。</p>}
         <External href={profile.url}>官方個人頁</External>
       </div>
     </div>
@@ -162,6 +162,13 @@ export default function Guide({snapshot, schedules}: {snapshot: Snapshot; schedu
             <div><div className="eyebrow">SHOW CALENDAR</div><h2>演出行事曆</h2></div>
             <div className={'sync-label' + (stale ? ' stale' : '')}><Icon name="clock" size={15}/> {stale ? '資料可能已過期' : '資料更新'} · {updateLabel} JST</div>
           </div>
+          {snapshot.aggregate && <p className="notice-inline sync-warning">
+            主班表為第三方彙整，最後成功擷取 {formatJapanTimestamp(snapshot.aggregate.fetchedAt)} JST。
+            {' '}<External href={snapshot.aggregate.source}>查看試算表</External>
+            {snapshot.aggregate.publishedAt && <> · 公告 {formatJapanTimestamp(snapshot.aggregate.publishedAt)} JST</>}
+            {snapshot.aggregate.post && <> · <External href={snapshot.aggregate.post}>原始公告</External></>}
+          </p>}
+          <p className="small-note">每日約日本時間 06:00 自動更新。個人公告與 Instagram 精選仍需核對，場次未公布時會保留未知。</p>
           {Object.keys(snapshot.errors).length > 0 && <p className="notice-inline sync-warning">部分來源更新失敗，目前顯示上次成功資料。</p>}
           <div className="calendar-layout">
             <div className="panel calendar-panel">
@@ -193,7 +200,7 @@ export default function Guide({snapshot, schedules}: {snapshot: Snapshot; schedu
               <div className="day-divider"/>
               {selectedEvents.length ? selectedEvents.map((e,i) => <div className="event-item" key={e.venue+i}><VenueBadge venue={e.venue}/><strong>{e.title}</strong></div>) :
                 <p className="muted day-empty">此日期沒有已收錄的活動公告。</p>}
-              {selectedRows.map((r,i) => <div className="event-item" key={r.venue+r.performer+i}><VenueBadge venue={r.venue}/><strong>{r.performer} · 第 {r.sessions.join('、')} 場</strong><span className="muted">{r.kind === 'event' ? '活動公告場次' : '已確認出勤'}</span><External href={r.source}>班表來源</External></div>)}
+              {selectedRows.map((r,i) => <div className="event-item" key={r.venue+r.performer+i}><VenueBadge venue={r.venue}/><strong>{r.performer} · {r.sessions.length ? '第 ' + r.sessions.join('、') + ' 場' : '場次未公布'}</strong><span className="muted">{r.kind === 'event' ? '活動公告場次' : r.kind === 'aggregate' ? '第三方彙整・可能異動' : '已確認出勤'}</span><External href={r.source}>班表來源</External></div>)}
               {!selectedRows.length && <p className="notice-inline"><Icon name="info" size={16}/> 個人出勤班表尚未確認</p>}
               <div className="day-divider"/>
               <div className="mini-heading">官網預約入口</div>
