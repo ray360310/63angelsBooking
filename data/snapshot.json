@@ -1,7 +1,7 @@
 {
   "venues": {
     "rokusan": {
-      "updatedAt": "2026-12-29T03:29:47.250Z",
+      "updatedAt": "2026-12-30T01:47:33.784Z",
       "profiles": [
         {
           "id": "akanemitani",
@@ -1160,7 +1160,6 @@
         }
       ],
       "calendar": {
-        "2026-12-29": "booking",
         "2026-12-30": "booking",
         "2026-12-31": "booking",
         "2027-01-01": "booking",
@@ -1191,13 +1190,10 @@
         "2027-01-26": "booking",
         "2027-01-27": "booking",
         "2027-01-28": "booking",
-        "2027-01-29": "booking"
+        "2027-01-29": "booking",
+        "2027-01-30": "booking"
       },
       "events": [
-        {
-          "date": "2026-12-29",
-          "title": "White party"
-        },
         {
           "date": "2026-12-30",
           "title": "White party"
@@ -1207,24 +1203,64 @@
           "title": "カウントダウン"
         },
         {
+          "date": "2027-01-01",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-02",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-03",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-04",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-05",
+          "title": "巫女"
+        },
+        {
+          "date": "2027-01-06",
+          "title": "巫女"
+        },
+        {
           "date": "2027-01-07",
           "title": "Asahi 1st Anniversary"
         },
         {
+          "date": "2027-01-11",
+          "title": "成人の日"
+        },
+        {
           "date": "2027-01-12",
-          "title": "ういデビュー‼︎"
+          "title": "ういデビュー‼︎ 和コーデ"
         },
         {
           "date": "2027-01-13",
-          "title": "2部第37回最終オーディション"
+          "title": "2部第37回最終オーディション 和コーデ"
+        },
+        {
+          "date": "2027-01-14",
+          "title": "和コーデ"
         },
         {
           "date": "2027-01-17",
           "title": "ゆあ卒業"
         },
         {
+          "date": "2027-01-18",
+          "title": "スポーツガーリッシュ"
+        },
+        {
+          "date": "2027-01-19",
+          "title": "スポーツガーリッシュ"
+        },
+        {
           "date": "2027-01-20",
-          "title": "あんなゲスト‼"
+          "title": "あんなゲスト‼スポーツガーリッシュ"
         },
         {
           "date": "2027-01-21",
@@ -1245,11 +1281,19 @@
         {
           "date": "2027-01-27",
           "title": "Yui Birthday Event"
+        },
+        {
+          "date": "2027-01-28",
+          "title": "ユニフォーム"
+        },
+        {
+          "date": "2027-01-29",
+          "title": "ユニフォーム"
         }
       ]
     },
     "spark": {
-      "updatedAt": "2026-12-29T03:29:58.225Z",
+      "updatedAt": "2026-12-30T01:47:46.122Z",
       "profiles": [
         {
           "id": "lilica",
@@ -1658,7 +1702,6 @@
         }
       ],
       "calendar": {
-        "2026-12-29": "booking",
         "2026-12-30": "booking",
         "2026-12-31": "booking",
         "2027-01-01": "closed",
@@ -1689,7 +1732,8 @@
         "2027-01-26": "booking",
         "2027-01-27": "booking",
         "2027-01-28": "booking",
-        "2027-01-29": "booking"
+        "2027-01-29": "booking",
+        "2027-01-30": "booking"
       },
       "events": [
         {
@@ -9589,6 +9633,18 @@
       "kind": "aggregate",
       "fetchedAt": "2026-12-28T00:38:28.305Z",
       "publishedAt": "2026-11-28T18:08:23.302Z"
+    },
+    {
+      "venue": "spark",
+      "performer": "OHAGI",
+      "date": "2027-01-25",
+      "sessions": [
+        1,
+        2,
+        3
+      ],
+      "source": "https://www.instagram.com/p/DhhXVofh9QX/",
+      "kind": "event"
     },
     {
       "venue": "spark",
