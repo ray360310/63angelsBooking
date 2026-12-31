@@ -1,7 +1,7 @@
 {
   "venues": {
     "rokusan": {
-      "updatedAt": "2026-12-30T01:47:33.784Z",
+      "updatedAt": "2026-12-31T01:30:49.672Z",
       "profiles": [
         {
           "id": "akanemitani",
@@ -1160,7 +1160,6 @@
         }
       ],
       "calendar": {
-        "2026-12-30": "booking",
         "2026-12-31": "booking",
         "2027-01-01": "booking",
         "2027-01-02": "booking",
@@ -1191,13 +1190,10 @@
         "2027-01-27": "booking",
         "2027-01-28": "booking",
         "2027-01-29": "booking",
-        "2027-01-30": "booking"
+        "2027-01-30": "booking",
+        "2027-01-31": "booking"
       },
       "events": [
-        {
-          "date": "2026-12-30",
-          "title": "White party"
-        },
         {
           "date": "2026-12-31",
           "title": "カウントダウン"
@@ -1289,11 +1285,15 @@
         {
           "date": "2027-01-29",
           "title": "ユニフォーム"
+        },
+        {
+          "date": "2027-01-30",
+          "title": "あんなゲスト‼ユニフォーム"
         }
       ]
     },
     "spark": {
-      "updatedAt": "2026-12-30T01:47:46.122Z",
+      "updatedAt": "2026-12-31T01:31:00.722Z",
       "profiles": [
         {
           "id": "lilica",
@@ -1326,17 +1326,6 @@
             "出身": "埼玉県",
             "趣味": "犬の散歩、サウナ",
             "特技": "人の歌に合わせて即興でハモる事"
-          }
-        },
-        {
-          "id": "sally",
-          "name": "SALLY",
-          "image": "https://cdn.sanity.io/images/hk0j0004/production/8b1fb6cbd9a7c1cede57dc08b4b541c478152a47-707x1061.jpg?w=300&h=450&q=80&fit=crop&auto=format",
-          "url": "https://superspark.tokyo/talent/sally/",
-          "fields": {
-            "出身": "神奈川県",
-            "趣味": "絶対音感、日常会話程度の英語力",
-            "特技": "絶対音感、日常会話程度の英語力"
           }
         },
         {
@@ -1553,15 +1542,6 @@
           }
         },
         {
-          "id": "kaguya",
-          "name": "KAGUYA",
-          "image": "https://cdn.sanity.io/images/hk0j0004/production/e20a4f9007205e6481928a57ec4cb3f9b42223b9-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
-          "url": "https://superspark.tokyo/talent/kaguya/",
-          "fields": {
-            "介紹": "KAGUYAは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
-          }
-        },
-        {
           "id": "kotoha",
           "name": "KOTOHA",
           "image": "https://cdn.sanity.io/images/hk0j0004/production/de3ca6cc26fecfdccb29f046bd53114f1a5587e1-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
@@ -1595,15 +1575,6 @@
           "url": "https://superspark.tokyo/talent/rei/",
           "fields": {
             "介紹": "REIは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
-          }
-        },
-        {
-          "id": "yuu",
-          "name": "YUU",
-          "image": "https://cdn.sanity.io/images/hk0j0004/production/c30292fda84221f681d989f63cd7b8a53ee9a2ae-399x600.webp?rect=0,1,399,599&w=300&h=450&q=80&fit=crop&auto=format",
-          "url": "https://superspark.tokyo/talent/yuu/",
-          "fields": {
-            "介紹": "YUUは六本木のショーパブ「SUPER SPARK TOKYO」の出演タレントです。プロフィールをご覧ください。"
           }
         },
         {
@@ -1702,7 +1673,6 @@
         }
       ],
       "calendar": {
-        "2026-12-30": "booking",
         "2026-12-31": "booking",
         "2027-01-01": "closed",
         "2027-01-02": "closed",
@@ -1733,7 +1703,8 @@
         "2027-01-27": "booking",
         "2027-01-28": "booking",
         "2027-01-29": "booking",
-        "2027-01-30": "booking"
+        "2027-01-30": "booking",
+        "2027-01-31": "booking"
       },
       "events": [
         {
@@ -1791,6 +1762,10 @@
         {
           "date": "2027-01-25",
           "title": "おはぎBD(1部2部3部)"
+        },
+        {
+          "date": "2027-01-30",
+          "title": "じゅん3周年(3部partyon)"
         }
       ]
     }
